@@ -1,24 +1,24 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-11-28T06:18:43.920Z",
+  "generatedAt": "2026-11-28T16:38:29.094Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 68,
+    "gdelt": 0,
     "googleNews": 150,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 0
   },
   "diagnostic": {
-    "totalFetched": 228,
-    "afterDedup": 189,
-    "big4Rejected": 1,
-    "englishOnly": 175,
-    "withinRecency": 80,
-    "scored": 80,
+    "totalFetched": 160,
+    "afterDedup": 148,
+    "big4Rejected": 2,
+    "englishOnly": 146,
+    "withinRecency": 46,
+    "scored": 46,
     "passed": 2
   },
   "rooms": {
@@ -32,8 +32,8 @@
         "domain": "gulfnews.com",
         "date": "2026-11-26",
         "description": "UAE Free Zones: Transfer pricing compliance key to retaining 0% corporate tax rate  Gulf News",
-        "hoursAgo": 47,
-        "score": 6.5,
+        "hoursAgo": 57,
+        "score": 6,
         "topic": "Tax & Regulatory",
         "origin": "google-news"
       }
@@ -46,7 +46,7 @@
         "domain": "gulfbusiness.com",
         "date": "2026-11-27",
         "description": "UAE Cabinet approves Agentic AI strategy, sets March 2027 launch for government AI concierge Mira  Gulf Business",
-        "hoursAgo": 7,
+        "hoursAgo": 17,
         "score": 7,
         "topic": "AI & Technology",
         "origin": "google-news"
