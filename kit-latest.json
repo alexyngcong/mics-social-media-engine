@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T12:57:37.702Z",
+  "generatedAt": "2026-11-29T22:28:55.859Z",
   "weekOf": "29 Nov 2026",
   "totalCount": 10,
   "posts": [
     {
       "n": 1,
-      "slug": "awaiting-world-signal",
+      "slug": "massive-drug-bust-dubai-customs-helps-st",
       "slot": {
         "day": "Sun",
         "time": "18:00 GST"
@@ -21,14 +21,14 @@
       "roomLabel": "WORLD PULSE",
       "theme": "geopolitics",
       "tier": "WEEK AHEAD MACRO",
-      "title": "Awaiting World signal",
-      "sourceUrl": "",
-      "filenameBase": "post-1-awaiting-world-signal",
-      "photoUrl": "/mics-social-media-engine/photos/world/05_world_globe.jpg",
+      "title": "Massive drug bust: Dubai Customs helps stop 2.24 million pills reaching Africa - Gulf Business",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeWlHdFpxWkJrbzN4YXU4dWtQUklzckFVeWZOOFhoVlE4c0xCN3E2NzFlR2NoREI2MFh6OFd3ejgtVjdDV2xVQmtfSHpGRktma2VDT05ybWx1d0J6TVFSeEdKUVlIRnVwdTBBV2QydDFEWXhEclZ5aVR0M0xwcThuSjRSSWNjZ1ktWmxiWGtGMjRwUQ?oc=5",
+      "filenameBase": "post-1-massive-drug-bust-dubai-customs-helps-st",
+      "photoUrl": "/mics-social-media-engine/photos/growth/01_dubai_skyline_night.jpg",
       "stat": "",
-      "headlineLine1": "Awaiting World signal",
-      "headlineLine2": "",
-      "hoursAgo": null
+      "headlineLine1": "Massive drug bust: Dubai Customs helps",
+      "headlineLine2": "stop 2.24 million pills reaching Afr…",
+      "hoursAgo": 15
     },
     {
       "n": 2,
