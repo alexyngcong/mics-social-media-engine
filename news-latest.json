@@ -1,31 +1,44 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-11-29T12:57:26.245Z",
+  "generatedAt": "2026-11-29T22:28:42.900Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 0,
-    "googleNews": 140,
+    "gdelt": 100,
+    "googleNews": 148,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 0
   },
   "diagnostic": {
-    "totalFetched": 150,
-    "afterDedup": 142,
+    "totalFetched": 258,
+    "afterDedup": 204,
     "big4Rejected": 3,
-    "englishOnly": 139,
-    "withinRecency": 29,
-    "scored": 29,
-    "passed": 0
+    "englishOnly": 184,
+    "withinRecency": 71,
+    "scored": 71,
+    "passed": 1
   },
   "rooms": {
     "growth": [],
     "capital": [],
     "risk": [],
-    "world": []
+    "world": [
+      {
+        "title": "Massive drug bust: Dubai Customs helps stop 2.24 million pills reaching Africa - Gulf Business",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeWlHdFpxWkJrbzN4YXU4dWtQUklzckFVeWZOOFhoVlE4c0xCN3E2NzFlR2NoREI2MFh6OFd3ejgtVjdDV2xVQmtfSHpGRktma2VDT05ybWx1d0J6TVFSeEdKUVlIRnVwdTBBV2QydDFEWXhEclZ5aVR0M0xwcThuSjRSSWNjZ1ktWmxiWGtGMjRwUQ?oc=5",
+        "source": "Gulf Business",
+        "domain": "gulfbusiness.com",
+        "date": "2026-11-29",
+        "description": "Massive drug bust: Dubai Customs helps stop 2.24 million pills reaching Africa  Gulf Business",
+        "hoursAgo": 15,
+        "score": 6,
+        "topic": "Global Economic Signals",
+        "origin": "google-news"
+      }
+    ]
   },
-  "totalCount": 0
+  "totalCount": 1
 }
