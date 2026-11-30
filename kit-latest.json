@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T03:59:42.777Z",
+  "generatedAt": "2026-11-30T06:10:29.729Z",
   "weekOf": "30 Nov 2026",
   "totalCount": 10,
   "posts": [
     {
       "n": 1,
-      "slug": "massive-drug-bust-dubai-customs-helps-st",
+      "slug": "uae-cabinet-approves-agentic-ai-strategy",
       "slot": {
         "day": "Sun",
         "time": "18:00 GST"
@@ -19,16 +19,16 @@
       "room": "world",
       "roomColor": "#5B8DEE",
       "roomLabel": "WORLD PULSE",
-      "theme": "geopolitics",
+      "theme": "ai_tech",
       "tier": "WEEK AHEAD MACRO",
-      "title": "Massive drug bust: Dubai Customs helps stop 2.24 million pills reaching Africa - Gulf Business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQeWlHdFpxWkJrbzN4YXU4dWtQUklzckFVeWZOOFhoVlE4c0xCN3E2NzFlR2NoREI2MFh6OFd3ejgtVjdDV2xVQmtfSHpGRktma2VDT05ybWx1d0J6TVFSeEdKUVlIRnVwdTBBV2QydDFEWXhEclZ5aVR0M0xwcThuSjRSSWNjZ1ktWmxiWGtGMjRwUQ?oc=5",
-      "filenameBase": "post-1-massive-drug-bust-dubai-customs-helps-st",
-      "photoUrl": "/mics-social-media-engine/photos/growth/01_dubai_skyline_night.jpg",
+      "title": "UAE Cabinet approves Agentic AI strategy, sets March 2027 launch for government AI concierge Mira - Gulf Business",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTTk2LXp0WElqWkZJLWVZRkRWMjhHeVNPLXZsUTVzamZxcUR5UjViOERJT3VoanJxRGZ3WXYwQzFRSEk1U2ZBdTZRWU9QRGtmUTJMRDRJRHotZ2Q5c3VwLWN4SEF4NS11ZlNsOHVvbHZqOGhSQ0h0cGNZNktBTHVHT0NVT1NidzBIemJEclhkc18tb0FzZDhsWFFadmZxZHhRM2RLaXFNNlJGaE9uenJQQ2NhdjYxSVVZamFmOV95UFZrLTAtNGJPbC1CUEhzZk0?oc=5",
+      "filenameBase": "post-1-uae-cabinet-approves-agentic-ai-strategy",
+      "photoUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1600&q=80&fit=crop&crop=entropy&auto=format",
       "stat": "",
-      "headlineLine1": "Massive drug bust: Dubai Customs helps",
-      "headlineLine2": "stop 2.24 million pills reaching Afr…",
-      "hoursAgo": 15
+      "headlineLine1": "UAE Cabinet approves Agentic AI stra…",
+      "headlineLine2": "March 2027 launch for government AI …",
+      "hoursAgo": 55
     },
     {
       "n": 2,
