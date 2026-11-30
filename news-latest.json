@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-11-30T06:10:17.505Z",
+  "generatedAt": "2026-11-30T20:50:00.793Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
@@ -14,31 +14,31 @@
   },
   "diagnostic": {
     "totalFetched": 160,
-    "afterDedup": 150,
+    "afterDedup": 151,
     "big4Rejected": 1,
-    "englishOnly": 149,
-    "withinRecency": 38,
-    "scored": 38,
+    "englishOnly": 150,
+    "withinRecency": 48,
+    "scored": 48,
     "passed": 1
   },
   "rooms": {
     "growth": [],
     "capital": [],
-    "risk": [],
-    "world": [
+    "risk": [
       {
-        "title": "UAE Cabinet approves Agentic AI strategy, sets March 2027 launch for government AI concierge Mira - Gulf Business",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTTk2LXp0WElqWkZJLWVZRkRWMjhHeVNPLXZsUTVzamZxcUR5UjViOERJT3VoanJxRGZ3WXYwQzFRSEk1U2ZBdTZRWU9QRGtmUTJMRDRJRHotZ2Q5c3VwLWN4SEF4NS11ZlNsOHVvbHZqOGhSQ0h0cGNZNktBTHVHT0NVT1NidzBIemJEclhkc18tb0FzZDhsWFFadmZxZHhRM2RLaXFNNlJGaE9uenJQQ2NhdjYxSVVZamFmOV95UFZrLTAtNGJPbC1CUEhzZk0?oc=5",
-        "source": "Gulf Business",
-        "domain": "gulfbusiness.com",
-        "date": "2026-11-27",
-        "description": "UAE Cabinet approves Agentic AI strategy, sets March 2027 launch for government AI concierge Mira  Gulf Business",
-        "hoursAgo": 55,
+        "title": "Abu Dhabi's Axight Makes First K-Beauty ODM Investment With approximately $210 Million War Chest, Betting Alongside Macquarie - BigGo Finance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aMFN1Zm5lS0dBYWNKaXJrdmFjdzQyMEZuU1BSYnozWThLYzlacDRIdnFZQWV4V2ZWai1xanp2NDMtZjg1YWRzS0d1Mk83d21ISGRaU25tWm9RZlY0eXA2YjZERVlNSUszTjhMSG5pbnpwRFdkN3c?oc=5",
+        "source": "BigGo Finance",
+        "domain": "finance.biggo.com",
+        "date": "2026-11-30",
+        "description": "Abu Dhabi's Axight Makes First K-Beauty ODM Investment With approximately $210 Million War Chest, Betting Alongside Macquarie  BigGo Finance",
+        "hoursAgo": 19,
         "score": 6,
-        "topic": "AI & Technology",
+        "topic": "Geopolitical Risk",
         "origin": "google-news"
       }
-    ]
+    ],
+    "world": []
   },
   "totalCount": 1
 }
