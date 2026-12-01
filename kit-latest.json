@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T20:50:13.645Z",
-  "weekOf": "30 Nov 2026",
+  "generatedAt": "2026-12-01T14:16:50.977Z",
+  "weekOf": "1 Dec 2026",
   "totalCount": 10,
   "posts": [
     {
       "n": 1,
-      "slug": "abu-dhabi-s-axight-makes-first-k-beauty-",
+      "slug": "awaiting-world-signal",
       "slot": {
         "day": "Sun",
         "time": "18:00 GST"
@@ -16,19 +16,19 @@
       "typeLabel": "WEEK AHEAD",
       "typeIcon": "🔒",
       "typeAccent": "#A8926A",
-      "room": "risk",
-      "roomColor": "#EF5555",
-      "roomLabel": "RISK · COMPLIANCE",
+      "room": "world",
+      "roomColor": "#5B8DEE",
+      "roomLabel": "WORLD PULSE",
       "theme": "geopolitics",
-      "tier": "WEEK AHEAD",
-      "title": "Abu Dhabi's Axight Makes First K-Beauty ODM Investment With approximately $210 Million War Chest, Betting Alongside Macquarie - BigGo Finance",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5aMFN1Zm5lS0dBYWNKaXJrdmFjdzQyMEZuU1BSYnozWThLYzlacDRIdnFZQWV4V2ZWai1xanp2NDMtZjg1YWRzS0d1Mk83d21ISGRaU25tWm9RZlY0eXA2YjZERVlNSUszTjhMSG5pbnpwRFdkN3c?oc=5",
-      "filenameBase": "post-1-abu-dhabi-s-axight-makes-first-k-beauty-",
-      "photoUrl": "/mics-social-media-engine/photos/growth/02_abu_dhabi_towers.jpg",
-      "stat": "$210M",
-      "headlineLine1": "Abu Dhabi's Axight Makes First K-Bea…",
-      "headlineLine2": "approximately $210 Million War Chest…",
-      "hoursAgo": 19
+      "tier": "WEEK AHEAD MACRO",
+      "title": "Awaiting World signal",
+      "sourceUrl": "",
+      "filenameBase": "post-1-awaiting-world-signal",
+      "photoUrl": "/mics-social-media-engine/photos/world/05_world_globe.jpg",
+      "stat": "",
+      "headlineLine1": "Awaiting World signal",
+      "headlineLine2": "",
+      "hoursAgo": null
     },
     {
       "n": 2,
