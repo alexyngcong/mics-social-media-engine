@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T13:34:09.803Z",
-  "weekOf": "2 Dec 2026",
+  "generatedAt": "2026-12-04T10:06:45.605Z",
+  "weekOf": "4 Dec 2026",
   "totalCount": 10,
   "posts": [
     {
       "n": 1,
-      "slug": "from-dh58-billion-to-dh1-9-trillion-how-",
+      "slug": "awaiting-world-signal",
       "slot": {
         "day": "Sun",
         "time": "18:00 GST"
@@ -21,14 +21,14 @@
       "roomLabel": "WORLD PULSE",
       "theme": "geopolitics",
       "tier": "WEEK AHEAD MACRO",
-      "title": "From Dh58 billion to Dh1.9 trillion: How the UAE transformed its economy in 50 years - Gulf News",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQT280V2JTM190b2s5RllJV3U4TWc5TFFTYUhtdGVybEwwZU5WWThtVk03NkY4U2RNT0NTdm9yQ3kzMFktZ1pjbkFPMUwyeS1UX0daNGxIVS1wZjhBS1hUZVJRRFEzNWtnaFUyaXI4NTFjZ0xhbjltM0ROSnROR2FjUzItX2I5SUUwVm1WMkpLQldUaGNPSkF6S2syUUk3ZERlRGZPZl9zVUxqZFdKTENqLTN6cWFxb1QycmRjU2hiVmtLNUZ4M0FaX3JQZTfSAd8BQVVfeXFMTVhhX3JKRTFoVExsRTdJUDNvMGxhWENCMEVTOFlMVUtJcmxlMXdDRGpTVUh1WEd1MzBKa3I4bDhjVWdjZFJXc1E1SE02a0hCX1RrU0NkRy1oSUpYUnVicXBkTU1kVmVVTEJHMWVlNW1OREVBRmZZaldHN1dwSXRBNEpvWHpCUGNGX3JscUVyN2RQX3ZDcVdUY0d1cW1LRmhXWWhrNHZQS3RXa1VrcnhYbFQyWE9KMW56RXhZcWdhZWVKbThya3NqVkROb1NYR3FrekpkZjBPRHNZNmdDdGVWVQ?oc=5",
-      "filenameBase": "post-1-from-dh58-billion-to-dh1-9-trillion-how-",
-      "photoUrl": "/mics-social-media-engine/photos/growth/01_dubai_skyline_night.jpg",
+      "title": "Awaiting World signal",
+      "sourceUrl": "",
+      "filenameBase": "post-1-awaiting-world-signal",
+      "photoUrl": "/mics-social-media-engine/photos/world/05_world_globe.jpg",
       "stat": "",
-      "headlineLine1": "From Dh58 billion to Dh1.9 trillion:…",
-      "headlineLine2": "the UAE transformed its economy in 5…",
-      "hoursAgo": 6
+      "headlineLine1": "Awaiting World signal",
+      "headlineLine2": "",
+      "hoursAgo": null
     },
     {
       "n": 2,
