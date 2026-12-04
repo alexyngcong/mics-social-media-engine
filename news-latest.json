@@ -1,68 +1,31 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-03T17:49:42.313Z",
+  "generatedAt": "2026-12-04T10:06:34.125Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 0,
+    "gdelt": 52,
     "googleNews": 148,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 0
   },
   "diagnostic": {
-    "totalFetched": 158,
-    "afterDedup": 149,
-    "big4Rejected": 1,
-    "englishOnly": 148,
-    "withinRecency": 46,
-    "scored": 46,
-    "passed": 3
+    "totalFetched": 210,
+    "afterDedup": 182,
+    "big4Rejected": 0,
+    "englishOnly": 168,
+    "withinRecency": 55,
+    "scored": 55,
+    "passed": 0
   },
   "rooms": {
     "growth": [],
     "capital": [],
-    "risk": [
-      {
-        "title": "UAE e-invoicing deadline nears: Here’s what you need to know - Arabian Business",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRWZqTlFxUEJOZVdTbDRISEpkMm1VdUE4VTF0bjRpZEdGdzBTM1ZDVG9JVktBTXhjUjJxa3BpbUNHSmcySUpPQkZ3eEREeWl0NkNqQU1EcHR0Mi1NQWpCWGNjckNSTEhPT19BT3dEUTRJdF9fNUM2X2w3eDkwcS1YM0NOSFlPZkFvUDNLbzFpSEFna1FFWWoxdVVnOGFiUDg?oc=5",
-        "source": "Arabian Business",
-        "domain": "arabianbusiness.com",
-        "date": "2026-12-03",
-        "description": "UAE e-invoicing deadline nears: Here’s what you need to know  Arabian Business",
-        "hoursAgo": 8,
-        "score": 6,
-        "topic": "Tax & Regulatory",
-        "origin": "google-news"
-      },
-      {
-        "title": "UAE e-invoicing: Businesses face $1,362 monthly fines as January deadline approaches - Arabian Business",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZkdlZFBxRDdRTGE2TXJxaXFkRkJBSGtISzFTWXhubk0tdEt1VFpVbV9FNUk1dldmbjZfS0FmaU9FbEx0TFFPcmRhM2k2SnFMaDBRMXhOejFabTdFX2lGeTI0eFFPa2pLWWp0Q0pBS19tOThvUXJFRVNvaFJNY0pLMk1SbDhmTUtYaC1xX3RtSlB5dWd5MFVPVFQtdldacV9nQ1hLSmdvTDNrUUpEQmw1VFdjNUd6UWhjd0dneUhB?oc=5",
-        "source": "Arabian Business",
-        "domain": "arabianbusiness.com",
-        "date": "2026-12-02",
-        "description": "UAE e-invoicing: Businesses face $1,362 monthly fines as January deadline approaches  Arabian Business",
-        "hoursAgo": 18,
-        "score": 6,
-        "topic": "Tax & Regulatory",
-        "origin": "google-news"
-      },
-      {
-        "title": "China's GCC Exports Rise 3.6% To $11.4B In October As Shipping Costs Surge - Forbes Middle East",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaHpHN0cyQTZBNzVPY2RHVGFwZ3NwbHNHZUhVd2RfeDg2NDhyb3YwTG1lN3kyeTZNT1ZTVEFLTEFyRFNEWEFhZFloekpudklFMERkVEpEN2h2bnVXbzlYM04wNjF3UVktNV9rTUpMMm55akU3QjVtR0dOMFpndHNnM2l1eEQ3S2pVNzBNN0lPNlBmQnVSaml3X1FFSDVfQi1wZ0RSZ1N0cVIzd2dRdEtqcmhwUkVIWks5R1duWWRxUlViRlEwUzJxQWRaSXVIcnVNNmNpZEdfbmZ4VXBEMGNMTQ?oc=5",
-        "source": "Forbes Middle East",
-        "domain": "forbesmiddleeast.com",
-        "date": "2026-12-03",
-        "description": "China's GCC Exports Rise 3.6% To $11.4B In October As Shipping Costs Surge  Forbes Middle East",
-        "hoursAgo": 3,
-        "score": 6,
-        "topic": "Geopolitical Risk",
-        "origin": "google-news"
-      }
-    ],
+    "risk": [],
     "world": []
   },
-  "totalCount": 3
+  "totalCount": 0
 }
