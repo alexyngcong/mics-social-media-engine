@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T10:06:45.605Z",
+  "generatedAt": "2026-12-04T20:19:12.060Z",
   "weekOf": "4 Dec 2026",
   "totalCount": 10,
   "posts": [
     {
       "n": 1,
-      "slug": "awaiting-world-signal",
+      "slug": "middle-east-tax-alert-uae-vat-credits-fr",
       "slot": {
         "day": "Sun",
         "time": "18:00 GST"
@@ -16,19 +16,19 @@
       "typeLabel": "WEEK AHEAD",
       "typeIcon": "🔒",
       "typeAccent": "#A8926A",
-      "room": "world",
-      "roomColor": "#5B8DEE",
-      "roomLabel": "WORLD PULSE",
-      "theme": "geopolitics",
-      "tier": "WEEK AHEAD MACRO",
-      "title": "Awaiting World signal",
-      "sourceUrl": "",
-      "filenameBase": "post-1-awaiting-world-signal",
-      "photoUrl": "/mics-social-media-engine/photos/world/05_world_globe.jpg",
+      "room": "risk",
+      "roomColor": "#EF5555",
+      "roomLabel": "RISK · COMPLIANCE",
+      "theme": "compliance_risk",
+      "tier": "WEEK AHEAD",
+      "title": "MIDDLE EAST TAX ALERT | UAE | VAT Credits From 2018 to 2021 Approaching the Statutory Deadline: Last chance to Claim by December 31, 2026 - Alvarez & Marsal",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMikAJBVV95cUxORUNlM1ZQek1vVEY1elJzS0g3cmpwN2RxUThNcy1qbmdpdWFCRHUtT2VHQ2xESnl5VmNmODhaRzZMZW9zek1UVVdDZXNfS0ZHVzFGZU9jd0pzNG5LN0NQazJvRDdoOGZhazd3czEyQ0V3RGx0ejJRdUN6OGdNRmJXX29sUThveF9HOFBMeVprWHIwTkJ3czVhZ18xczlZakVXX0tpMWpMZG9QeDFZeC1pM19tWXUzakhxb1FhcV9IbzFfd1lPZ09zdTZJVlo3WDRLM19MVmhhYUhiZ1c3M3BkOTh5Ujh0ZUhCWEpPOGN2OGNBaTJlYWdkNGotWjlia2ZzY0tNQWY3cDNSYmJEMzZLMw?oc=5",
+      "filenameBase": "post-1-middle-east-tax-alert-uae-vat-credits-fr",
+      "photoUrl": "/mics-social-media-engine/photos/risk/05_audit_documents.jpg",
       "stat": "",
-      "headlineLine1": "Awaiting World signal",
-      "headlineLine2": "",
-      "hoursAgo": null
+      "headlineLine1": "MIDDLE EAST TAX ALERT | UAE | VAT Cr…",
+      "headlineLine2": "the Statutory Deadline: Last chance …",
+      "hoursAgo": 11
     },
     {
       "n": 2,
