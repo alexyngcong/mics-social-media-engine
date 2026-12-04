@@ -1,31 +1,44 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-04T10:06:34.125Z",
+  "generatedAt": "2026-12-04T20:18:58.051Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 52,
-    "googleNews": 148,
+    "gdelt": 0,
+    "googleNews": 150,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 0
   },
   "diagnostic": {
-    "totalFetched": 210,
-    "afterDedup": 182,
-    "big4Rejected": 0,
-    "englishOnly": 168,
-    "withinRecency": 55,
-    "scored": 55,
-    "passed": 0
+    "totalFetched": 160,
+    "afterDedup": 151,
+    "big4Rejected": 3,
+    "englishOnly": 148,
+    "withinRecency": 38,
+    "scored": 38,
+    "passed": 1
   },
   "rooms": {
     "growth": [],
     "capital": [],
-    "risk": [],
+    "risk": [
+      {
+        "title": "MIDDLE EAST TAX ALERT | UAE | VAT Credits From 2018 to 2021 Approaching the Statutory Deadline: Last chance to Claim by December 31, 2026 - Alvarez & Marsal",
+        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxORUNlM1ZQek1vVEY1elJzS0g3cmpwN2RxUThNcy1qbmdpdWFCRHUtT2VHQ2xESnl5VmNmODhaRzZMZW9zek1UVVdDZXNfS0ZHVzFGZU9jd0pzNG5LN0NQazJvRDdoOGZhazd3czEyQ0V3RGx0ejJRdUN6OGdNRmJXX29sUThveF9HOFBMeVprWHIwTkJ3czVhZ18xczlZakVXX0tpMWpMZG9QeDFZeC1pM19tWXUzakhxb1FhcV9IbzFfd1lPZ09zdTZJVlo3WDRLM19MVmhhYUhiZ1c3M3BkOTh5Ujh0ZUhCWEpPOGN2OGNBaTJlYWdkNGotWjlia2ZzY0tNQWY3cDNSYmJEMzZLMw?oc=5",
+        "source": "Alvarez & Marsal",
+        "domain": "alvarezandmarsal.com",
+        "date": "2026-12-04",
+        "description": "MIDDLE EAST TAX ALERT | UAE | VAT Credits From 2018 to 2021 Approaching the Statutory Deadline: Last chance to Claim by December 31, 2026  Alvarez & Marsal",
+        "hoursAgo": 11,
+        "score": 6,
+        "topic": "Tax & Regulatory",
+        "origin": "google-news"
+      }
+    ],
     "world": []
   },
-  "totalCount": 0
+  "totalCount": 1
 }
