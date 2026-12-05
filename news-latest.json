@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-05T06:00:23.217Z",
+  "generatedAt": "2026-12-05T16:49:43.838Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
@@ -14,12 +14,12 @@
   },
   "diagnostic": {
     "totalFetched": 160,
-    "afterDedup": 153,
-    "big4Rejected": 2,
-    "englishOnly": 151,
-    "withinRecency": 35,
-    "scored": 35,
-    "passed": 2
+    "afterDedup": 150,
+    "big4Rejected": 0,
+    "englishOnly": 150,
+    "withinRecency": 33,
+    "scored": 33,
+    "passed": 1
   },
   "rooms": {
     "growth": [
@@ -30,28 +30,15 @@
         "domain": "arabianbusiness.com",
         "date": "2026-12-04",
         "description": "Dubai real estate records $14.8bn in November transactions as mortgage values surge 19%  Arabian Business",
-        "hoursAgo": 11,
+        "hoursAgo": 21,
         "score": 6,
         "topic": "Real Estate & Construction",
         "origin": "google-news"
       }
     ],
     "capital": [],
-    "risk": [
-      {
-        "title": "MIDDLE EAST TAX ALERT | UAE | VAT Credits From 2018 to 2021 Approaching the Statutory Deadline: Last chance to Claim by December 31, 2026 - Alvarez & Marsal",
-        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxORUNlM1ZQek1vVEY1elJzS0g3cmpwN2RxUThNcy1qbmdpdWFCRHUtT2VHQ2xESnl5VmNmODhaRzZMZW9zek1UVVdDZXNfS0ZHVzFGZU9jd0pzNG5LN0NQazJvRDdoOGZhazd3czEyQ0V3RGx0ejJRdUN6OGdNRmJXX29sUThveF9HOFBMeVprWHIwTkJ3czVhZ18xczlZakVXX0tpMWpMZG9QeDFZeC1pM19tWXUzakhxb1FhcV9IbzFfd1lPZ09zdTZJVlo3WDRLM19MVmhhYUhiZ1c3M3BkOTh5Ujh0ZUhCWEpPOGN2OGNBaTJlYWdkNGotWjlia2ZzY0tNQWY3cDNSYmJEMzZLMw?oc=5",
-        "source": "Alvarez & Marsal",
-        "domain": "alvarezandmarsal.com",
-        "date": "2026-12-04",
-        "description": "MIDDLE EAST TAX ALERT | UAE | VAT Credits From 2018 to 2021 Approaching the Statutory Deadline: Last chance to Claim by December 31, 2026  Alvarez & Marsal",
-        "hoursAgo": 21,
-        "score": 6,
-        "topic": "Tax & Regulatory",
-        "origin": "google-news"
-      }
-    ],
+    "risk": [],
     "world": []
   },
-  "totalCount": 2
+  "totalCount": 1
 }
