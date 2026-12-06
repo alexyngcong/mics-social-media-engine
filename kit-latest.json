@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T16:49:55.570Z",
-  "weekOf": "5 Dec 2026",
+  "generatedAt": "2026-12-06T01:30:02.859Z",
+  "weekOf": "6 Dec 2026",
   "totalCount": 10,
   "posts": [
     {
       "n": 1,
-      "slug": "dubai-real-estate-records-14-8bn-in-nove",
+      "slug": "awaiting-world-signal",
       "slot": {
         "day": "Sun",
         "time": "18:00 GST"
@@ -16,19 +16,19 @@
       "typeLabel": "WEEK AHEAD",
       "typeIcon": "🔒",
       "typeAccent": "#A8926A",
-      "room": "growth",
-      "roomColor": "#4ADE80",
-      "roomLabel": "GROWTH SIGNALS",
-      "theme": "real_estate",
-      "tier": "WEEK AHEAD GROWTH",
-      "title": "Dubai real estate records $14.8bn in November transactions as mortgage values surge 19% - Arabian Business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaWWJrV3U2VklGQVdfbDdsT2JBdUdSSUF3VU5UanJ0NXJEYU52bndSQzNFTWRLUGV4VDNoZHRHbGpScmE0ZHptSWNiYXNZZG1GSzh3TFhoa2lBUWFXMDIxS2xZSlhuLWhfMlZHOG55akg0TWp0SUpVNTVB?oc=5",
-      "filenameBase": "post-1-dubai-real-estate-records-14-8bn-in-nove",
-      "photoUrl": "/mics-social-media-engine/photos/growth/01_dubai_skyline_night.jpg",
-      "stat": "$14.8b",
-      "headlineLine1": "Dubai real estate records $14.8bn in…",
-      "headlineLine2": "transactions as mortgage values surg…",
-      "hoursAgo": 21
+      "room": "world",
+      "roomColor": "#5B8DEE",
+      "roomLabel": "WORLD PULSE",
+      "theme": "geopolitics",
+      "tier": "WEEK AHEAD MACRO",
+      "title": "Awaiting World signal",
+      "sourceUrl": "",
+      "filenameBase": "post-1-awaiting-world-signal",
+      "photoUrl": "/mics-social-media-engine/photos/world/05_world_globe.jpg",
+      "stat": "",
+      "headlineLine1": "Awaiting World signal",
+      "headlineLine2": "",
+      "hoursAgo": null
     },
     {
       "n": 2,
