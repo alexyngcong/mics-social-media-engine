@@ -1,31 +1,44 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-07T06:13:17.418Z",
+  "generatedAt": "2026-12-07T21:25:08.264Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
     "gdelt": 0,
-    "googleNews": 140,
+    "googleNews": 150,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 0
   },
   "diagnostic": {
-    "totalFetched": 150,
-    "afterDedup": 140,
+    "totalFetched": 160,
+    "afterDedup": 151,
     "big4Rejected": 0,
-    "englishOnly": 140,
-    "withinRecency": 27,
-    "scored": 27,
-    "passed": 0
+    "englishOnly": 151,
+    "withinRecency": 46,
+    "scored": 46,
+    "passed": 1
   },
   "rooms": {
     "growth": [],
     "capital": [],
     "risk": [],
-    "world": []
+    "world": [
+      {
+        "title": "UAE non-oil economy records strongest growth in 32 months, new orders surge - Gulf News",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcDFWOWZoZllSNk1veXptb1RYSkFNLWlQWXNheTA3bFJBREd4cHVEQmV5aXJBaWF6aDIxa0p1YXdVODRoYl9vc0RQUUZvSzQtOGc0cnJLTHlzNEJRMnZlM3JzT1JkQVRSRVZ1UFoteU1XTC1rLTJVOVk1UnJXR0JqaFdobXl3U3owMy12aW1aUmhlcGJLV0VnNFFLS0NqdEpuZmU5X1J5RGF3Ml9qb0lCckpvaEMtazTSAccBQVVfeXFMTXBWdV9scFhwNndkS1RFbTFKRjY2WjNYTTkzVkZWVHdBdXVERDJ3QzZiWFRXTEI1cmlBQ1NkMzMzdFg2dGo3VGp6bXFyM1JOLVFJaThJY0g2a2ozX3pBOWdsQ2dlQ0JjOUZpUVdkdmJ6S1lEOEZiblNqZ0NhY1lzdkNueXFyOHg4bDFjRi10RkRrUXFsWWRIa0RpMlVvM3h1VzRidXEtVGVZVGlDWEphS0NHal9JUjBNN2FBNTJTaWhtaFR4Q3JFUQ?oc=5",
+        "source": "Gulf News",
+        "domain": "gulfnews.com",
+        "date": "2026-12-07",
+        "description": "UAE non-oil economy records strongest growth in 32 months, new orders surge  Gulf News",
+        "hoursAgo": 15,
+        "score": 6,
+        "topic": "Oil & Energy Markets",
+        "origin": "google-news"
+      }
+    ]
   },
-  "totalCount": 0
+  "totalCount": 1
 }
