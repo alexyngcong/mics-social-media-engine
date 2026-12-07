@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T06:13:30.558Z",
+  "generatedAt": "2026-12-07T21:25:25.851Z",
   "weekOf": "7 Dec 2026",
   "totalCount": 10,
   "posts": [
     {
       "n": 1,
-      "slug": "awaiting-world-signal",
+      "slug": "uae-non-oil-economy-records-strongest-gr",
       "slot": {
         "day": "Sun",
         "time": "18:00 GST"
@@ -19,16 +19,16 @@
       "room": "world",
       "roomColor": "#5B8DEE",
       "roomLabel": "WORLD PULSE",
-      "theme": "geopolitics",
+      "theme": "oil_energy",
       "tier": "WEEK AHEAD MACRO",
-      "title": "Awaiting World signal",
-      "sourceUrl": "",
-      "filenameBase": "post-1-awaiting-world-signal",
-      "photoUrl": "/mics-social-media-engine/photos/world/05_world_globe.jpg",
+      "title": "UAE non-oil economy records strongest growth in 32 months, new orders surge - Gulf News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcDFWOWZoZllSNk1veXptb1RYSkFNLWlQWXNheTA3bFJBREd4cHVEQmV5aXJBaWF6aDIxa0p1YXdVODRoYl9vc0RQUUZvSzQtOGc0cnJLTHlzNEJRMnZlM3JzT1JkQVRSRVZ1UFoteU1XTC1rLTJVOVk1UnJXR0JqaFdobXl3U3owMy12aW1aUmhlcGJLV0VnNFFLS0NqdEpuZmU5X1J5RGF3Ml9qb0lCckpvaEMtazTSAccBQVVfeXFMTXBWdV9scFhwNndkS1RFbTFKRjY2WjNYTTkzVkZWVHdBdXVERDJ3QzZiWFRXTEI1cmlBQ1NkMzMzdFg2dGo3VGp6bXFyM1JOLVFJaThJY0g2a2ozX3pBOWdsQ2dlQ0JjOUZpUVdkdmJ6S1lEOEZiblNqZ0NhY1lzdkNueXFyOHg4bDFjRi10RkRrUXFsWWRIa0RpMlVvM3h1VzRidXEtVGVZVGlDWEphS0NHal9JUjBNN2FBNTJTaWhtaFR4Q3JFUQ?oc=5",
+      "filenameBase": "post-1-uae-non-oil-economy-records-strongest-gr",
+      "photoUrl": "/mics-social-media-engine/photos/growth/01_dubai_skyline_night.jpg",
       "stat": "",
-      "headlineLine1": "Awaiting World signal",
-      "headlineLine2": "",
-      "hoursAgo": null
+      "headlineLine1": "UAE non-oil economy records strongest",
+      "headlineLine2": "growth in 32 months, new orders surge",
+      "hoursAgo": 15
     },
     {
       "n": 2,
