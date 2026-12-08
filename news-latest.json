@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-08T09:50:04.505Z",
+  "generatedAt": "2026-12-08T23:06:26.340Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
@@ -14,12 +14,12 @@
   },
   "diagnostic": {
     "totalFetched": 160,
-    "afterDedup": 151,
-    "big4Rejected": 1,
+    "afterDedup": 152,
+    "big4Rejected": 2,
     "englishOnly": 150,
-    "withinRecency": 40,
-    "scored": 40,
-    "passed": 2
+    "withinRecency": 48,
+    "scored": 48,
+    "passed": 1
   },
   "rooms": {
     "growth": [],
@@ -27,30 +27,18 @@
     "risk": [],
     "world": [
       {
-        "title": "GITEX GLOBAL 2026 opens in Dubai as AI leaders explore $42 trillion infrastructure opportunity - Emirates 24|7",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYTh4V3BQeERRYk5DSXFuSXFpWllrZjRZZUlRNk8tUEw2UTRVQjRld0c0Tl8zZjRBOTk5S0JOUDhGYVp0bV9EVlRZd3ZuaHR5cVF3WnZtRENsdDBGbS1ybVZIeDhwLVZXTDFFMmlGWmg2ZVlTZU5TUzZTdEtNa2IxQ3Y4aTgwRGZ6dFZ3QzVMNlBuWVBoTUtabjZZTDNUVVBCUWJ5Y0Fhd1F4bFlQVE1HbGZTUGI2X2duNnkxMGdMZks5OFZQbGRacGRRdi1VdGQz0gHrAUFVX3lxTE5uNTdIb1llNWJkbTI4enhTWWdvRmlEbWV0enlvOE5kOVZ6dF9xSGh5b0JfRTVKZ1R4MlFYYjM5NndaWlVDR0pHeFFrazlFaXlBS2FVZXhRbmlWWE90WlhxQ1RPR1JwS1Q1Slp6dXpwS1VSTGtFSl9Cdl9uY0xsT05ia2c3bEF1V3JYQ2FYOTFYdDB0REUxTW9SM0x2Zzk3VS1OejJrYnlSNHAxb3duUjVmZ1l3MktDY09acHI4c01XeGdqMWJ4WDRsUFJWYUlBSDBpVk5wcWdDcEhTMC11OGJmYjQ4aXpoYkJQbGM?oc=5",
-        "source": "Emirates 24|7",
-        "domain": "emirates247.com",
-        "date": "2026-12-07",
-        "description": "GITEX GLOBAL 2026 opens in Dubai as AI leaders explore $42 trillion infrastructure opportunity  Emirates 24|7",
-        "hoursAgo": 20,
-        "score": 6,
-        "topic": "AI & Technology",
-        "origin": "google-news"
-      },
-      {
         "title": "Dubai property ads: Experts warn sensational social media marketing can hurt credibility and investor trust - Emirates 24|7",
         "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNVd2T0h2bm1kT0lrbGd3eDlRd0ZJSF8xejBiakNQTDVXOVZiRDNMYW9WaXJ5T0JzdEI0RlRlVC12SkZLTnVWa1BkYUk4ZHJWUmJjUHgtZUlORjdZODNRb2F1ekRKNUI3WEVZMlg3eHpSMnBBNnhfaUVWUzg0VnhLTlhoamsxN0NZaGR0UFg1WmU5R2U5bmNjQldZS09GR1hlX3owSC1qemprTnA1MVc2NF9yYkJPVHpDUDhhMlBwcGlSMThqT3IyS2EzLTBmcXFNdmJfb2g0enFUOXfSAfYBQVVfeXFMTXFaZkZMUTVJa2lPMlZjMnFSa3d5a1JtbEZuNUg3T0RLd0ZaR2Fqd1k0X2ZxRE9lVGNMekQzcm0zT3JaQjR1TG9CYUJONzFSUmpZX0x4QkdTRGcyYXFYVGo4TnVwZGU3Nk5WWmJYSWwwR3RZWTdhbF9ELVJOYWJKWHF4VjBhYmlmcWxtZGxTc2k5ZmNXOUZjOWdhZDB6RHFqWWpZRU1zZ3FHSlhuMHlzWDhiYXlvWE5iN3BiM3h3eUVOeUppNEVIVEF3anFtVFFZUl95MVpPOUFlcXM0VUJmbTR1T2REaU9uRDhjLWZpQW5NWTVHSC1n?oc=5",
         "source": "Emirates 24|7",
         "domain": "emirates247.com",
         "date": "2026-12-08",
         "description": "Dubai property ads: Experts warn sensational social media marketing can hurt credibility and investor trust  Emirates 24|7",
-        "hoursAgo": 9,
+        "hoursAgo": 22,
         "score": 6,
         "topic": "Global Economic Signals",
         "origin": "google-news"
       }
     ]
   },
-  "totalCount": 2
+  "totalCount": 1
 }
