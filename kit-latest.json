@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T23:06:40.815Z",
-  "weekOf": "8 Dec 2026",
+  "generatedAt": "2026-12-09T09:39:51.160Z",
+  "weekOf": "9 Dec 2026",
   "totalCount": 10,
   "posts": [
     {
       "n": 1,
-      "slug": "dubai-property-ads-experts-warn-sensatio",
+      "slug": "awaiting-world-signal",
       "slot": {
         "day": "Sun",
         "time": "18:00 GST"
@@ -19,16 +19,16 @@
       "room": "world",
       "roomColor": "#5B8DEE",
       "roomLabel": "WORLD PULSE",
-      "theme": "real_estate",
+      "theme": "geopolitics",
       "tier": "WEEK AHEAD MACRO",
-      "title": "Dubai property ads: Experts warn sensational social media marketing can hurt credibility and investor trust - Emirates 24|7",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNVd2T0h2bm1kT0lrbGd3eDlRd0ZJSF8xejBiakNQTDVXOVZiRDNMYW9WaXJ5T0JzdEI0RlRlVC12SkZLTnVWa1BkYUk4ZHJWUmJjUHgtZUlORjdZODNRb2F1ekRKNUI3WEVZMlg3eHpSMnBBNnhfaUVWUzg0VnhLTlhoamsxN0NZaGR0UFg1WmU5R2U5bmNjQldZS09GR1hlX3owSC1qemprTnA1MVc2NF9yYkJPVHpDUDhhMlBwcGlSMThqT3IyS2EzLTBmcXFNdmJfb2g0enFUOXfSAfYBQVVfeXFMTXFaZkZMUTVJa2lPMlZjMnFSa3d5a1JtbEZuNUg3T0RLd0ZaR2Fqd1k0X2ZxRE9lVGNMekQzcm0zT3JaQjR1TG9CYUJONzFSUmpZX0x4QkdTRGcyYXFYVGo4TnVwZGU3Nk5WWmJYSWwwR3RZWTdhbF9ELVJOYWJKWHF4VjBhYmlmcWxtZGxTc2k5ZmNXOUZjOWdhZDB6RHFqWWpZRU1zZ3FHSlhuMHlzWDhiYXlvWE5iN3BiM3h3eUVOeUppNEVIVEF3anFtVFFZUl95MVpPOUFlcXM0VUJmbTR1T2REaU9uRDhjLWZpQW5NWTVHSC1n?oc=5",
-      "filenameBase": "post-1-dubai-property-ads-experts-warn-sensatio",
-      "photoUrl": "/mics-social-media-engine/photos/growth/01_dubai_skyline_night.jpg",
+      "title": "Awaiting World signal",
+      "sourceUrl": "",
+      "filenameBase": "post-1-awaiting-world-signal",
+      "photoUrl": "/mics-social-media-engine/photos/world/05_world_globe.jpg",
       "stat": "",
-      "headlineLine1": "Dubai property ads: Experts warn sen…",
-      "headlineLine2": "marketing can hurt credibility and i…",
-      "hoursAgo": 22
+      "headlineLine1": "Awaiting World signal",
+      "headlineLine2": "",
+      "hoursAgo": null
     },
     {
       "n": 2,
