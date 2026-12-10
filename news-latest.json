@@ -1,44 +1,44 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-10T02:24:16.398Z",
+  "generatedAt": "2026-12-10T19:13:52.706Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 0,
-    "googleNews": 150,
+    "gdelt": 46,
+    "googleNews": 130,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 0
   },
   "diagnostic": {
-    "totalFetched": 160,
-    "afterDedup": 151,
-    "big4Rejected": 1,
-    "englishOnly": 150,
-    "withinRecency": 60,
-    "scored": 60,
+    "totalFetched": 186,
+    "afterDedup": 166,
+    "big4Rejected": 0,
+    "englishOnly": 158,
+    "withinRecency": 66,
+    "scored": 66,
     "passed": 1
   },
   "rooms": {
-    "growth": [
-      {
-        "title": "Exclusive / Abu Dhabi’s new real estate fund aims to hit $10 billion in five years - Semafor",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdUptbXBMOTJhbW5BTkJqdU5adHRxcmJzalAxVzdVUnJzRzNCa3I5OE5FblNtWTd0eXB5TkZka085ZTgxS3ZQaHp5V1dHUGljbld5cERKeGQyMDZfWmNadHUtUlU2ejJIU21JQlJ3SmF3Q1lCRTc5SEIyTXJ1azcwOFZiNm5vUnJxSHZGWFFaMjdIRjlDWDUzQ3FvRXYwZ3Z0V0UteHJUMHZjZXNYWFRlVg?oc=5",
-        "source": "Semafor",
-        "domain": "semafor.com",
-        "date": "2026-12-09",
-        "description": "Exclusive / Abu Dhabi’s new real estate fund aims to hit $10 billion in five years  Semafor",
-        "hoursAgo": 14,
-        "score": 6,
-        "topic": "Real Estate & Construction",
-        "origin": "google-news"
-      }
-    ],
+    "growth": [],
     "capital": [],
     "risk": [],
-    "world": []
+    "world": [
+      {
+        "title": "Robo.ai's Neurovia AI Signs Strategic Partnership with Cross Point Targeting a US$90 Million Commercial Opportunity in the UAE - TradingView",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOMkRKUEtENWR1MFZuRE8xbDI4U0M2RVg2TnRxWllFZTJxcFgxM1phYjk1aGdvdFZwMDVhWFE3ZEx3LWtBUEhWNXJiNjAwcEhvaHdHTTNsaHdtRlpzQ2pjUzN2SlRwdTliQmVRQjJpWm5xZm1peDBWQlRFNnNzejZSbk55RW1NSGtNUjVYckszd21HU3lqd0dUQmZkNFhNTE5raEVxV0dBYXBYenJQX3hTVWtJVF9PSFZYWlBKejA5cUlacmt4WTVOeDBSV0pEZkhPZXo1Q0MxeG5xaC1INTZnbzZSYkkzTngyaWd2a0hrbFI0TzhSbC1ZQUI4OGY1VHNGdVI4WWtyc0RPVEhZYUdlWlJfODZYQQ?oc=5",
+        "source": "TradingView",
+        "domain": "tradingview.com",
+        "date": "2026-12-10",
+        "description": "Robo.ai's Neurovia AI Signs Strategic Partnership with Cross Point Targeting a US$90 Million Commercial Opportunity in the UAE  TradingView",
+        "hoursAgo": 6,
+        "score": 6,
+        "topic": "AI & Technology",
+        "origin": "google-news"
+      }
+    ]
   },
   "totalCount": 1
 }
