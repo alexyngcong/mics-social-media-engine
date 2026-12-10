@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T09:39:51.160Z",
-  "weekOf": "9 Dec 2026",
+  "generatedAt": "2026-12-10T02:24:30.453Z",
+  "weekOf": "10 Dec 2026",
   "totalCount": 10,
   "posts": [
     {
       "n": 1,
-      "slug": "awaiting-world-signal",
+      "slug": "exclusive-abu-dhabi-s-new-real-estate-fu",
       "slot": {
         "day": "Sun",
         "time": "18:00 GST"
@@ -16,19 +16,19 @@
       "typeLabel": "WEEK AHEAD",
       "typeIcon": "🔒",
       "typeAccent": "#A8926A",
-      "room": "world",
-      "roomColor": "#5B8DEE",
-      "roomLabel": "WORLD PULSE",
-      "theme": "geopolitics",
-      "tier": "WEEK AHEAD MACRO",
-      "title": "Awaiting World signal",
-      "sourceUrl": "",
-      "filenameBase": "post-1-awaiting-world-signal",
-      "photoUrl": "/mics-social-media-engine/photos/world/05_world_globe.jpg",
-      "stat": "",
-      "headlineLine1": "Awaiting World signal",
-      "headlineLine2": "",
-      "hoursAgo": null
+      "room": "growth",
+      "roomColor": "#4ADE80",
+      "roomLabel": "GROWTH SIGNALS",
+      "theme": "real_estate",
+      "tier": "WEEK AHEAD GROWTH",
+      "title": "Exclusive / Abu Dhabi’s new real estate fund aims to hit $10 billion in five years - Semafor",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdUptbXBMOTJhbW5BTkJqdU5adHRxcmJzalAxVzdVUnJzRzNCa3I5OE5FblNtWTd0eXB5TkZka085ZTgxS3ZQaHp5V1dHUGljbld5cERKeGQyMDZfWmNadHUtUlU2ejJIU21JQlJ3SmF3Q1lCRTc5SEIyTXJ1azcwOFZiNm5vUnJxSHZGWFFaMjdIRjlDWDUzQ3FvRXYwZ3Z0V0UteHJUMHZjZXNYWFRlVg?oc=5",
+      "filenameBase": "post-1-exclusive-abu-dhabi-s-new-real-estate-fu",
+      "photoUrl": "/mics-social-media-engine/photos/growth/04_abu_dhabi_corniche.jpg",
+      "stat": "$10B",
+      "headlineLine1": "Exclusive / Abu Dhabi’s new real est…",
+      "headlineLine2": "fund aims to hit $10 billion in five…",
+      "hoursAgo": 14
     },
     {
       "n": 2,
