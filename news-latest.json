@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-09T09:39:38.779Z",
+  "generatedAt": "2026-12-10T02:24:16.398Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
@@ -14,18 +14,31 @@
   },
   "diagnostic": {
     "totalFetched": 160,
-    "afterDedup": 153,
-    "big4Rejected": 2,
-    "englishOnly": 151,
-    "withinRecency": 51,
-    "scored": 51,
-    "passed": 0
+    "afterDedup": 151,
+    "big4Rejected": 1,
+    "englishOnly": 150,
+    "withinRecency": 60,
+    "scored": 60,
+    "passed": 1
   },
   "rooms": {
-    "growth": [],
+    "growth": [
+      {
+        "title": "Exclusive / Abu Dhabi’s new real estate fund aims to hit $10 billion in five years - Semafor",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdUptbXBMOTJhbW5BTkJqdU5adHRxcmJzalAxVzdVUnJzRzNCa3I5OE5FblNtWTd0eXB5TkZka085ZTgxS3ZQaHp5V1dHUGljbld5cERKeGQyMDZfWmNadHUtUlU2ejJIU21JQlJ3SmF3Q1lCRTc5SEIyTXJ1azcwOFZiNm5vUnJxSHZGWFFaMjdIRjlDWDUzQ3FvRXYwZ3Z0V0UteHJUMHZjZXNYWFRlVg?oc=5",
+        "source": "Semafor",
+        "domain": "semafor.com",
+        "date": "2026-12-09",
+        "description": "Exclusive / Abu Dhabi’s new real estate fund aims to hit $10 billion in five years  Semafor",
+        "hoursAgo": 14,
+        "score": 6,
+        "topic": "Real Estate & Construction",
+        "origin": "google-news"
+      }
+    ],
     "capital": [],
     "risk": [],
     "world": []
   },
-  "totalCount": 0
+  "totalCount": 1
 }
