@@ -1,25 +1,25 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-10T19:13:52.706Z",
+  "generatedAt": "2026-12-11T09:59:23.022Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 46,
-    "googleNews": 130,
+    "gdelt": 95,
+    "googleNews": 140,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 0
   },
   "diagnostic": {
-    "totalFetched": 186,
-    "afterDedup": 166,
-    "big4Rejected": 0,
-    "englishOnly": 158,
-    "withinRecency": 66,
-    "scored": 66,
-    "passed": 1
+    "totalFetched": 245,
+    "afterDedup": 209,
+    "big4Rejected": 2,
+    "englishOnly": 189,
+    "withinRecency": 95,
+    "scored": 95,
+    "passed": 2
   },
   "rooms": {
     "growth": [],
@@ -33,12 +33,24 @@
         "domain": "tradingview.com",
         "date": "2026-12-10",
         "description": "Robo.ai's Neurovia AI Signs Strategic Partnership with Cross Point Targeting a US$90 Million Commercial Opportunity in the UAE  TradingView",
-        "hoursAgo": 6,
+        "hoursAgo": 20,
+        "score": 6,
+        "topic": "AI & Technology",
+        "origin": "google-news"
+      },
+      {
+        "title": "Could AI change how Dubai’s property market works? Dubai Land Department takes a major step - Gulf Business",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSXppOVpfam95RWVkb2VNNVlZN3RXLXdlYWRNUUNmeTNyNnlQT2tCY1drVUlmY2RmY0R0TDV6T1NoVGZNMVNnZTVsbWE2MFBEajcySDFPaW5OcVJ5SWRZdHlUYmtXM3otUUV0SHo0Z3U1b29kU214blJsekd4aThSWHVoWkN3Y3F5SFhVdy1oVUxUNGtoMXlnQkkxbmp5Q0Q3NTc2a21kX0xJbDNCY29zaE9DNDRtdU5FQURBWFRDNDMtdHJQcWJ6MUhXVUJOZnlIRTMxbEVvai1mRlhhSl9STQ?oc=5",
+        "source": "Gulf Business",
+        "domain": "gulfbusiness.com",
+        "date": "2026-12-11",
+        "description": "Could AI change how Dubai’s property market works? Dubai Land Department takes a major step  Gulf Business",
+        "hoursAgo": 5,
         "score": 6,
         "topic": "AI & Technology",
         "origin": "google-news"
       }
     ]
   },
-  "totalCount": 1
+  "totalCount": 2
 }
