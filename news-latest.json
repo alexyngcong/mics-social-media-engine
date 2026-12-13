@@ -1,25 +1,25 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-12T23:42:20.851Z",
+  "generatedAt": "2026-12-13T11:41:56.384Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 50,
-    "googleNews": 140,
+    "gdelt": 0,
+    "googleNews": 150,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 0
   },
   "diagnostic": {
-    "totalFetched": 200,
-    "afterDedup": 177,
+    "totalFetched": 160,
+    "afterDedup": 153,
     "big4Rejected": 2,
-    "englishOnly": 163,
-    "withinRecency": 61,
-    "scored": 61,
-    "passed": 3
+    "englishOnly": 151,
+    "withinRecency": 35,
+    "scored": 35,
+    "passed": 2
   },
   "rooms": {
     "growth": [],
@@ -31,38 +31,26 @@
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQck5MSkRiMW5SRFotdlVkcERFZk9mcFFMUmdhcGVDcjJiMDc1OEdsRjVrRjhMNW5jYzVXcjlDclNVOGg2eWtxVDliWFpNZGVQaGozbmNQVDl6ck5OcmpCdW9TRTRDYWhvTnhaYmtramVZTkdDSU1hcXFmUTB2WUpqeE4tTHhzYURVdHVKSXFWSWZCRHZlOFdxX3FJY1dZNWRLUVNhdkFsdzhJNmI1N3JGYXBRQ2ZRRkFBSGY5ZTBXZmlGNjVKdWljbHhKYw?oc=5",
         "source": "Gulf Business",
         "domain": "gulfbusiness.com",
-        "date": "2026-12-12",
+        "date": "2026-12-13",
         "description": "UAE Cabinet approves Agentic AI strategy, sets March 2027 launch for government AI concierge Mira  Gulf Business",
-        "hoursAgo": 23,
+        "hoursAgo": 8,
         "score": 7,
         "topic": "AI & Technology",
         "origin": "google-news"
       },
       {
-        "title": "ADIO and Finstreet sign agreement to expand SME access to private capital markets in Abu Dhabi - مكتب أبوظبي الإعلامي",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQTDFhX3lHRVlrTnBXYzRTSzJjUGdIVnRkOV9kQ2JFT3RwYVhZanA3WnB6a1V5c0FxTElzZERMM1FPUm9YUjduQlZmdERfeHR6TDIyV2cyUGY3Vkl3bXVCcFZ3NzFZa2gxeWphUnhmTHU3Z21LTFVubUs2U3RxeExuTjFPa1pWTTAtWUJmcWs4cnRpM0RpazRabjV3M0gtdGxfVWdmeDNRNUxSeTJGT25aajZDOEl5dHQ0V1Qzakl1SkpFeXJ2X0F6aC1KZWEzaHpLUENYR29Da2R0Ymo0ckIya1dwSmlicndBUzFXTHp6SkhzaU81?oc=5",
-        "source": "مكتب أبوظبي الإعلامي",
-        "domain": "mediaoffice.abudhabi",
-        "date": "2026-12-12",
-        "description": "ADIO and Finstreet sign agreement to expand SME access to private capital markets in Abu Dhabi  مكتب أبوظبي الإعلامي",
-        "hoursAgo": 15,
+        "title": "India-UAE tech trade grows as electronics exports reach $5.28 billion - Gulf News",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOam5qY3VBV0VZdWhvZHRER21NeGRLQkt1dmFDSTNJd3ZjSHN1S1pVTk05XzlXWjN2aUJ6TVNYbzZDUjVlSEd5cmRaemNudmFYclRONk9wOWRuYTE2MVBWSnBkN3dYSUpER1lCMWlQTmNYQ3JQTUtJYzl5Q1psUk5IQ1JoS1pWZnliVDQ4bVhtenRDOXp2VmdUVXVfUE90QzRucUlhb0hDdG15SUxic3BF0gG_AUFVX3lxTE9tUTZTVW5kR1J1R2Fpb1JmSl9wVXBfWFo0bV9rclg4MkRlTU1ON0trTUdjdFZlRFdDU21vbnpQU25WTjlzUnRmVkJpX0JZYVI4VmxTSF9lUFJnSG5DOXZ4SWZIOUFIcjc1RnlialdDYktWQ0tnVDdIWF9NOE1KZ2x3YllHQjgycFN2NVNvSmhJOWVBcE1Ta1czUnhPZzlCSVBubFRFcm5LYmNkTFpVNDM1TWowdDJxckptVUl6Zjhr?oc=5",
+        "source": "Gulf News",
+        "domain": "gulfnews.com",
+        "date": "2026-12-13",
+        "description": "India-UAE tech trade grows as electronics exports reach $5.28 billion  Gulf News",
+        "hoursAgo": 1,
         "score": 6,
         "topic": "Global Economic Signals",
-        "origin": "google-news"
-      },
-      {
-        "title": "UAE Cybersecurity Council, Proofpoint announce strategic collaboration to strengthen AI security - Emirates 24|7",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVW15RTBvMjh4QTJSOFdGQ25Mcm5CcVpqZzlJY2dBY0RBV2RxcGtKQTd1V3gzeEtMeHR0LWVLNDlHMnJzSXVmSEZ3MGRzWGVMWUNwNzUzUXdveTI0eXFMVnZRcWxkcUNySmxyLVloanhkaExnNTlITXdnd1dWYTZISG9Dbms4TWJTYXg1eTRjRWRKdTc3Y3JNUXdoQi1FVGV0SFlxbG8zM2d5bXA1TmxWLUtwVnA5emZRYzBDNlRxSVFpSVhYUHBGalMwcGTSAecBQVVfeXFMUGRSd0FPdUJqVF9nbU40a1lzRDVQU1hEaE1sVmdkZmZ6cGF3RXRyZ3pjX3dObVZFQUFxT0ZpcTJ3ODcyZkp5TGM1RmdWbUFIX0RMTzdpSjUtaHpSVjgzeEVDVV9Ba1BKbUtJUDN6VXk3eXRWYlpZV0ptZ0REeVJqcTZBWDZHaXRFXzhsNnRDazRkNk1zUkRuV3VHWWI0bVpaYVp2aEtLWXhZVzE4R1JiN0N0ZnUwNGFkZGVRWWFIc2hHczRsWHhtbngya245MWJkcXhtbTlrWlVFakdudnVxRXZlZHROZEU0?oc=5",
-        "source": "Emirates 24|7",
-        "domain": "emirates247.com",
-        "date": "2026-12-12",
-        "description": "UAE Cybersecurity Council, Proofpoint announce strategic collaboration to strengthen AI security  Emirates 24|7",
-        "hoursAgo": 10,
-        "score": 6,
-        "topic": "AI & Technology",
         "origin": "google-news"
       }
     ]
   },
-  "totalCount": 3
+  "totalCount": 2
 }
