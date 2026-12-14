@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T19:14:07.901Z",
-  "weekOf": "10 Dec 2026",
+  "generatedAt": "2026-12-14T03:15:46.161Z",
+  "weekOf": "14 Dec 2026",
   "totalCount": 10,
   "posts": [
     {
       "n": 1,
-      "slug": "robo-ai-s-neurovia-ai-signs-strategic-pa",
+      "slug": "dubai-s-record-aed-403-5-billion-budget-",
       "slot": {
         "day": "Sun",
         "time": "18:00 GST"
@@ -16,19 +16,19 @@
       "typeLabel": "WEEK AHEAD",
       "typeIcon": "🔒",
       "typeAccent": "#A8926A",
-      "room": "world",
-      "roomColor": "#5B8DEE",
-      "roomLabel": "WORLD PULSE",
-      "theme": "ai_tech",
-      "tier": "WEEK AHEAD MACRO",
-      "title": "Robo.ai's Neurovia AI Signs Strategic Partnership with Cross Point Targeting a US$90 Million Commercial Opportunity in the UAE - TradingView",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOMkRKUEtENWR1MFZuRE8xbDI4U0M2RVg2TnRxWllFZTJxcFgxM1phYjk1aGdvdFZwMDVhWFE3ZEx3LWtBUEhWNXJiNjAwcEhvaHdHTTNsaHdtRlpzQ2pjUzN2SlRwdTliQmVRQjJpWm5xZm1peDBWQlRFNnNzejZSbk55RW1NSGtNUjVYckszd21HU3lqd0dUQmZkNFhNTE5raEVxV0dBYXBYenJQX3hTVWtJVF9PSFZYWlBKejA5cUlacmt4WTVOeDBSV0pEZkhPZXo1Q0MxeG5xaC1INTZnbzZSYkkzTngyaWd2a0hrbFI0TzhSbC1ZQUI4OGY1VHNGdVI4WWtyc0RPVEhZYUdlWlJfODZYQQ?oc=5",
-      "filenameBase": "post-1-robo-ai-s-neurovia-ai-signs-strategic-pa",
-      "photoUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1600&q=80&fit=crop&crop=entropy&auto=format",
-      "stat": "$90M",
-      "headlineLine1": "Robo.ai's Neurovia AI Signs Strategi…",
-      "headlineLine2": "Point Targeting a US$90 Million Comm…",
-      "hoursAgo": 6
+      "room": "growth",
+      "roomColor": "#4ADE80",
+      "roomLabel": "GROWTH SIGNALS",
+      "theme": "growth_expansion",
+      "tier": "WEEK AHEAD GROWTH",
+      "title": "Dubai’s record AED 403.5 billion budget to boost economic growth and investment - Emirates 24|7",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLXpuMnVTbHZMZ3dUV3ZWS3ZsSllXMF9Ndl9UcnRsdnVNM1RSaVprS3VSb2xLbjRTdlZtc2xHbVdpTXdOQ09FNG9xTlFpTUh1clhBNnJhQlVVdUJZTkRYQjBTQW5nQmFRWEJmb0lTa2pCMGZaQ0ZZNnllRGlQc3JSaE04dm5VUHdIZ09IdDdsSjEyTlc2dGM0ckh4dVhlUVRDLU5fQ1d4dDhTaTZQc1BrX2Y5bVBXYy13QXJ30gHWAUFVX3lxTFBNQzNBLWY3TFQ2Qkxub0QzbjhtNGQ4NXFKUE1rb3IyZy1jNFJVQWxJLXVxWFF5TzZFSm0xR0hJdkcxcWZNVTFhbXNic2lHY2pYM0dXQlpkUEY4VnUzY0lqZmloUnM3R1ZwSUVXeGk1akNpV3VFbENiNHdHZmx4dDI3TVZ1cW5rOGNoRXZldVZQNWt1RkNqTDBlU0lZenZXaTA5UXQ3Qy1iZGZrMnZnNjMzTFRIMXk2OTBTLXhVX1M5ZG5OLUNrd2UxS1hzc3BzMTc5WTFwVlE?oc=5",
+      "filenameBase": "post-1-dubai-s-record-aed-403-5-billion-budget-",
+      "photoUrl": "/mics-social-media-engine/photos/growth/01_dubai_skyline_night.jpg",
+      "stat": "AED 403.5B",
+      "headlineLine1": "Dubai’s record AED 403.5 billion bud…",
+      "headlineLine2": "economic growth and investment - Emi…",
+      "hoursAgo": 13
     },
     {
       "n": 2,
