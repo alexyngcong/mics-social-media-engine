@@ -1,28 +1,41 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-14T20:25:53.600Z",
+  "generatedAt": "2026-12-15T18:19:27.507Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 26,
+    "gdelt": 10,
     "googleNews": 150,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 0
   },
   "diagnostic": {
-    "totalFetched": 186,
-    "afterDedup": 165,
+    "totalFetched": 170,
+    "afterDedup": 157,
     "big4Rejected": 3,
-    "englishOnly": 150,
-    "withinRecency": 49,
-    "scored": 49,
-    "passed": 2
+    "englishOnly": 152,
+    "withinRecency": 48,
+    "scored": 48,
+    "passed": 3
   },
   "rooms": {
-    "growth": [],
+    "growth": [
+      {
+        "title": "Dubai residential property prices hit new high of Dhs1,967 per square foot in 2026 - Gulf Business",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcFdzUmwzTjAxbVd2U2Y5T1BtTG1oVkpGLWwxY084bkFEUkJ5VzNRNTBPOEM4NGRZcmFuNW1qWEVUeUtsem5oQUtnZnk0QXpIYlZMWndSTlJjV0ppTkRIaEdrbkZ0OGd1V3dCYzVwSXFNbk15dVQtNndtVVNHSjA1c3BjNzJGNHpxMkhURVI4SFVnRTkwSE9tMEY4SFJJOC1zV2I2THI0dkwzcDdpYzRucV82TGk1SDdmUWRneFlJLTVIZFRmaWc?oc=5",
+        "source": "Gulf Business",
+        "domain": "gulfbusiness.com",
+        "date": "2026-12-15",
+        "description": "Dubai residential property prices hit new high of Dhs1,967 per square foot in 2026  Gulf Business",
+        "hoursAgo": 8,
+        "score": 6,
+        "topic": "Real Estate & Construction",
+        "origin": "google-news"
+      }
+    ],
     "capital": [],
     "risk": [
       {
@@ -32,27 +45,26 @@
         "domain": "gulfnews.com",
         "date": "2026-12-14",
         "description": "UAE e-invoicing: what businesses must do before go-live deadline  Gulf News",
-        "hoursAgo": 11,
-        "score": 7,
+        "hoursAgo": 33,
+        "score": 6.5,
         "topic": "Tax & Regulatory",
         "origin": "google-news"
       }
     ],
     "world": [
       {
-        "title": "UAE $1 . 4 trillion US investment deal has exceeded first - year targets , says Yousef Al Otaiba",
-        "url": "https://www.thenationalnews.com/news/uae/2026/12/14/uaes-14-trillion-us-investment-deal-has-exceeded-first-year-targets-says-yousef-al-otaiba/",
-        "source": "The National",
-        "domain": "thenationalnews.com",
-        "date": "2026-12-14",
-        "description": "UAE $1 . 4 trillion US investment deal has exceeded first - year targets , says Yousef Al Otaiba",
-        "imageUrl": "https://www.thenationalnews.com/resizer/v2/3HOOQORXFJHDNHXE64BN4QYPKQ.jpg?auth=568b882d0ea85d59340d4b72711afe8339ff18e07fc9b742a0ee4054e290586f&smart=true",
-        "hoursAgo": 3,
+        "title": "‘UAE is like the Texas of America,’ says renowned investor who predicted 2008 crash - Gulf Business",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92S2V4Ull4a2RKckFKdmhmT2hmd0ZnWjc0TEhJODRZc2xUVTl5ZXZJSXF6SkJKeks3MTFYbmZvOWxTTkJxOUlDd3FPZm9oM0s0dC15cjJDWDY5VDhFS19RMWJXa0lTOG9RMHNJV2FnZU5LS05hRUNjZmRn?oc=5",
+        "source": "Gulf Business",
+        "domain": "gulfbusiness.com",
+        "date": "2026-12-15",
+        "description": "‘UAE is like the Texas of America,’ says renowned investor who predicted 2008 crash  Gulf Business",
+        "hoursAgo": 10,
         "score": 7,
         "topic": "Global Economic Signals",
-        "origin": "gdelt"
+        "origin": "google-news"
       }
     ]
   },
-  "totalCount": 2
+  "totalCount": 3
 }
