@@ -1,22 +1,22 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-15T18:19:27.507Z",
+  "generatedAt": "2026-12-16T09:07:26.615Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 10,
-    "googleNews": 150,
+    "gdelt": 0,
+    "googleNews": 140,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 0
   },
   "diagnostic": {
-    "totalFetched": 170,
-    "afterDedup": 157,
-    "big4Rejected": 3,
-    "englishOnly": 152,
+    "totalFetched": 150,
+    "afterDedup": 144,
+    "big4Rejected": 2,
+    "englishOnly": 142,
     "withinRecency": 48,
     "scored": 48,
     "passed": 3
@@ -30,7 +30,7 @@
         "domain": "gulfbusiness.com",
         "date": "2026-12-15",
         "description": "Dubai residential property prices hit new high of Dhs1,967 per square foot in 2026  Gulf Business",
-        "hoursAgo": 8,
+        "hoursAgo": 22,
         "score": 6,
         "topic": "Real Estate & Construction",
         "origin": "google-news"
@@ -45,7 +45,7 @@
         "domain": "gulfnews.com",
         "date": "2026-12-14",
         "description": "UAE e-invoicing: what businesses must do before go-live deadline  Gulf News",
-        "hoursAgo": 33,
+        "hoursAgo": 48,
         "score": 6.5,
         "topic": "Tax & Regulatory",
         "origin": "google-news"
@@ -53,14 +53,14 @@
     ],
     "world": [
       {
-        "title": "‘UAE is like the Texas of America,’ says renowned investor who predicted 2008 crash - Gulf Business",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE92S2V4Ull4a2RKckFKdmhmT2hmd0ZnWjc0TEhJODRZc2xUVTl5ZXZJSXF6SkJKeks3MTFYbmZvOWxTTkJxOUlDd3FPZm9oM0s0dC15cjJDWDY5VDhFS19RMWJXa0lTOG9RMHNJV2FnZU5LS05hRUNjZmRn?oc=5",
-        "source": "Gulf Business",
-        "domain": "gulfbusiness.com",
-        "date": "2026-12-15",
-        "description": "‘UAE is like the Texas of America,’ says renowned investor who predicted 2008 crash  Gulf Business",
-        "hoursAgo": 10,
-        "score": 7,
+        "title": "Beyond the tax advantage: What the UAE and Saudi Arabia’s 15% global minimum tax means for businesses - Arabian Business",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMjlBd2VTWGFGY3N6T0RndDNnTGE1TkFwUjREbkprTXo5V01ESzdOQzQwVU9ZUk8tbHRKQWtqeE9WTW9ZSWl0YUV0dGxMTGp5M2NscE9HNHJ4V3A5T2xJRS04Wjd6MWxrNVFtamFKbDFnRjBkb3JfalVCYVR4aHVKZGRsWWNXTm8?oc=5",
+        "source": "Arabian Business",
+        "domain": "arabianbusiness.com",
+        "date": "2026-12-16",
+        "description": "Beyond the tax advantage: What the UAE and Saudi Arabia’s 15% global minimum tax means for businesses  Arabian Business",
+        "hoursAgo": 4,
+        "score": 6,
         "topic": "Global Economic Signals",
         "origin": "google-news"
       }
