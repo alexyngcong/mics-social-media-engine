@@ -1,53 +1,40 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-16T09:07:26.615Z",
+  "generatedAt": "2026-12-16T20:47:32.095Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
     "gdelt": 0,
-    "googleNews": 140,
+    "googleNews": 130,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 0
   },
   "diagnostic": {
-    "totalFetched": 150,
-    "afterDedup": 144,
+    "totalFetched": 140,
+    "afterDedup": 136,
     "big4Rejected": 2,
-    "englishOnly": 142,
-    "withinRecency": 48,
-    "scored": 48,
-    "passed": 3
+    "englishOnly": 134,
+    "withinRecency": 40,
+    "scored": 40,
+    "passed": 2
   },
   "rooms": {
-    "growth": [
-      {
-        "title": "Dubai residential property prices hit new high of Dhs1,967 per square foot in 2026 - Gulf Business",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcFdzUmwzTjAxbVd2U2Y5T1BtTG1oVkpGLWwxY084bkFEUkJ5VzNRNTBPOEM4NGRZcmFuNW1qWEVUeUtsem5oQUtnZnk0QXpIYlZMWndSTlJjV0ppTkRIaEdrbkZ0OGd1V3dCYzVwSXFNbk15dVQtNndtVVNHSjA1c3BjNzJGNHpxMkhURVI4SFVnRTkwSE9tMEY4SFJJOC1zV2I2THI0dkwzcDdpYzRucV82TGk1SDdmUWRneFlJLTVIZFRmaWc?oc=5",
-        "source": "Gulf Business",
-        "domain": "gulfbusiness.com",
-        "date": "2026-12-15",
-        "description": "Dubai residential property prices hit new high of Dhs1,967 per square foot in 2026  Gulf Business",
-        "hoursAgo": 22,
-        "score": 6,
-        "topic": "Real Estate & Construction",
-        "origin": "google-news"
-      }
-    ],
+    "growth": [],
     "capital": [],
     "risk": [
       {
-        "title": "UAE e-invoicing: what businesses must do before go-live deadline - Gulf News",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTXBmb1dPZHVINFoxenV0TWVmT0JSYy00QjdWV3Z0SG1rSWFRMEJpdy1tSVdSSzhYZWprVmRxWlVacFJWRUZ5Z1R3bHl2Q0ZNU2N1M3YxOWRRSnZ0T1ZSTzlMd09YNXIxcGRtWUVqUWJTNERoV2M4Q3ZSbFVtcWpwU0o0V0wxUlZvQWJJekR2TjJNM3NHZFdvbDVEVnZrcEJOWGE4RTh6RUnSAbgBQVVfeXFMUFZjdkUzSXV6WGpjS2ZIQ3dVUGRKVXYtN25EWXpzRk1WRnRtVXhUMWJCbmRQaTBvTEV2LTBVd3A2R0lHQ3ZKRmJicU9zZ1puSG1PeDhoN3RsNXdBd1NBTmdJM0tvMWhYYjQ3X01jenhlaFVYSUhQOFZNTzhKdG05R2NmVFB5cEkxY09fc1FjMXpJM1hJTnJYOGdjY3RlODl3Vk1qODZ6ZHpMQjBxNV9zbld4ZjQtLUFFeA?oc=5",
-        "source": "Gulf News",
-        "domain": "gulfnews.com",
-        "date": "2026-12-14",
-        "description": "UAE e-invoicing: what businesses must do before go-live deadline  Gulf News",
-        "hoursAgo": 48,
-        "score": 6.5,
-        "topic": "Tax & Regulatory",
+        "title": "Middle East latest: Tanker hit by projectile off Saudi Arabia, sparking engine room fire - The National",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0IyTVBKTHd2SzFTOUs1ZXJDOU8tWGxEU0dBWHhjOEx4dDVBTENMOU5jcHhkRV8wbWl4eVU4WVEyT2dnRDVybU5DaVJfX3VZdG5sWjRSOE1Gdko1V3ZZcmdnZ1VScHlfcF9Zay1aRjZUOFh6ZktGTmdyWHpqTnlFSmlnY0xhTy05R1J0M3BwUEFkUQ?oc=5",
+        "source": "The National",
+        "domain": "thenationalnews.com",
+        "date": "2026-12-16",
+        "description": "Middle East latest: Tanker hit by projectile off Saudi Arabia, sparking engine room fire  The National",
+        "hoursAgo": 17,
+        "score": 6,
+        "topic": "Geopolitical Risk",
         "origin": "google-news"
       }
     ],
@@ -59,12 +46,12 @@
         "domain": "arabianbusiness.com",
         "date": "2026-12-16",
         "description": "Beyond the tax advantage: What the UAE and Saudi Arabia’s 15% global minimum tax means for businesses  Arabian Business",
-        "hoursAgo": 4,
+        "hoursAgo": 16,
         "score": 6,
         "topic": "Global Economic Signals",
         "origin": "google-news"
       }
     ]
   },
-  "totalCount": 3
+  "totalCount": 2
 }
