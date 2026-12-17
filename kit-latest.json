@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T10:32:03.033Z",
-  "weekOf": "14 Dec 2026",
+  "generatedAt": "2026-12-17T14:52:58.010Z",
+  "weekOf": "17 Dec 2026",
   "totalCount": 10,
   "posts": [
     {
       "n": 1,
-      "slug": "dubai-s-record-aed-403-5-billion-budget-",
+      "slug": "oil-climbs-3-as-shipping-attacks-threate",
       "slot": {
         "day": "Sun",
         "time": "18:00 GST"
@@ -16,19 +16,19 @@
       "typeLabel": "WEEK AHEAD",
       "typeIcon": "🔒",
       "typeAccent": "#A8926A",
-      "room": "growth",
-      "roomColor": "#4ADE80",
-      "roomLabel": "GROWTH SIGNALS",
-      "theme": "growth_expansion",
-      "tier": "WEEK AHEAD GROWTH",
-      "title": "Dubai’s record AED 403.5 billion budget to boost economic growth and investment - Emirates 24|7",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLXpuMnVTbHZMZ3dUV3ZWS3ZsSllXMF9Ndl9UcnRsdnVNM1RSaVprS3VSb2xLbjRTdlZtc2xHbVdpTXdOQ09FNG9xTlFpTUh1clhBNnJhQlVVdUJZTkRYQjBTQW5nQmFRWEJmb0lTa2pCMGZaQ0ZZNnllRGlQc3JSaE04dm5VUHdIZ09IdDdsSjEyTlc2dGM0ckh4dVhlUVRDLU5fQ1d4dDhTaTZQc1BrX2Y5bVBXYy13QXJ30gHWAUFVX3lxTFBNQzNBLWY3TFQ2Qkxub0QzbjhtNGQ4NXFKUE1rb3IyZy1jNFJVQWxJLXVxWFF5TzZFSm0xR0hJdkcxcWZNVTFhbXNic2lHY2pYM0dXQlpkUEY4VnUzY0lqZmloUnM3R1ZwSUVXeGk1akNpV3VFbENiNHdHZmx4dDI3TVZ1cW5rOGNoRXZldVZQNWt1RkNqTDBlU0lZenZXaTA5UXQ3Qy1iZGZrMnZnNjMzTFRIMXk2OTBTLXhVX1M5ZG5OLUNrd2UxS1hzc3BzMTc5WTFwVlE?oc=5",
-      "filenameBase": "post-1-dubai-s-record-aed-403-5-billion-budget-",
-      "photoUrl": "/mics-social-media-engine/photos/growth/01_dubai_skyline_night.jpg",
-      "stat": "AED 403.5B",
-      "headlineLine1": "Dubai’s record AED 403.5 billion bud…",
-      "headlineLine2": "economic growth and investment - Emi…",
-      "hoursAgo": 13
+      "room": "risk",
+      "roomColor": "#EF5555",
+      "roomLabel": "RISK · COMPLIANCE",
+      "theme": "oil_energy",
+      "tier": "WEEK AHEAD",
+      "title": "Oil Climbs 3% as Shipping Attacks Threaten Resilient Gulf Flows - WSJ",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnJfWENLRC1GX0NpQS15S0dfWWFOeXJScy1FNWZBamZhd2lLUXcybm9HTDFER241V0M5Zlk0bTVKVGF5SndLWHJValRoY21MVVVVdXR3dHIzdGEzQWxNZERIYzd0NVloYXMzczh0emZGRy10T2xXdE1ZcTBXLV8yWDBrZ1huUHpXMWFBeW5RbmFCTDIyUDZ3a2Y5b0RINmhYVXNfNmlEOG1TLXozTkpaTmx2X0FMTmtfcEZ2akZrUmJrS2Vh?oc=5",
+      "filenameBase": "post-1-oil-climbs-3-as-shipping-attacks-threate",
+      "photoUrl": "/mics-social-media-engine/photos/world/02_shipping_port.jpg",
+      "stat": "3%",
+      "headlineLine1": "Oil Climbs 3% as Shipping Attacks",
+      "headlineLine2": "Threaten Resilient Gulf Flows",
+      "hoursAgo": 1
     },
     {
       "n": 2,
