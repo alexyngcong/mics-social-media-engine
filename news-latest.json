@@ -1,24 +1,24 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-16T20:47:32.095Z",
+  "generatedAt": "2026-12-17T04:40:44.262Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
     "gdelt": 0,
-    "googleNews": 130,
+    "googleNews": 150,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 0
   },
   "diagnostic": {
-    "totalFetched": 140,
-    "afterDedup": 136,
+    "totalFetched": 160,
+    "afterDedup": 153,
     "big4Rejected": 2,
-    "englishOnly": 134,
-    "withinRecency": 40,
-    "scored": 40,
+    "englishOnly": 151,
+    "withinRecency": 50,
+    "scored": 50,
     "passed": 2
   },
   "rooms": {
@@ -26,15 +26,15 @@
     "capital": [],
     "risk": [
       {
-        "title": "Middle East latest: Tanker hit by projectile off Saudi Arabia, sparking engine room fire - The National",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0IyTVBKTHd2SzFTOUs1ZXJDOU8tWGxEU0dBWHhjOEx4dDVBTENMOU5jcHhkRV8wbWl4eVU4WVEyT2dnRDVybU5DaVJfX3VZdG5sWjRSOE1Gdko1V3ZZcmdnZ1VScHlfcF9Zay1aRjZUOFh6ZktGTmdyWHpqTnlFSmlnY0xhTy05R1J0M3BwUEFkUQ?oc=5",
-        "source": "The National",
-        "domain": "thenationalnews.com",
-        "date": "2026-12-16",
-        "description": "Middle East latest: Tanker hit by projectile off Saudi Arabia, sparking engine room fire  The National",
-        "hoursAgo": 17,
+        "title": "UAE e-invoicing: what businesses must do before go-live deadline - Gulf News",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTXBmb1dPZHVINFoxenV0TWVmT0JSYy00QjdWV3Z0SG1rSWFRMEJpdy1tSVdSSzhYZWprVmRxWlVacFJWRUZ5Z1R3bHl2Q0ZNU2N1M3YxOWRRSnZ0T1ZSTzlMd09YNXIxcGRtWUVqUWJTNERoV2M4Q3ZSbFVtcWpwU0o0V0wxUlZvQWJJekR2TjJNM3NHZFdvbDVEVnZrcEJOWGE4RTh6RUnSAbgBQVVfeXFMUFZjdkUzSXV6WGpjS2ZIQ3dVUGRKVXYtN25EWXpzRk1WRnRtVXhUMWJCbmRQaTBvTEV2LTBVd3A2R0lHQ3ZKRmJicU9zZ1puSG1PeDhoN3RsNXdBd1NBTmdJM0tvMWhYYjQ3X01jenhlaFVYSUhQOFZNTzhKdG05R2NmVFB5cEkxY09fc1FjMXpJM1hJTnJYOGdjY3RlODl3Vk1qODZ6ZHpMQjBxNV9zbld4ZjQtLUFFeA?oc=5",
+        "source": "Gulf News",
+        "domain": "gulfnews.com",
+        "date": "2026-12-14",
+        "description": "UAE e-invoicing: what businesses must do before go-live deadline  Gulf News",
+        "hoursAgo": 68,
         "score": 6,
-        "topic": "Geopolitical Risk",
+        "topic": "Tax & Regulatory",
         "origin": "google-news"
       }
     ],
@@ -46,7 +46,7 @@
         "domain": "arabianbusiness.com",
         "date": "2026-12-16",
         "description": "Beyond the tax advantage: What the UAE and Saudi Arabia’s 15% global minimum tax means for businesses  Arabian Business",
-        "hoursAgo": 16,
+        "hoursAgo": 24,
         "score": 6,
         "topic": "Global Economic Signals",
         "origin": "google-news"
