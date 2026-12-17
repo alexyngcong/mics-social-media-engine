@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T14:52:58.010Z",
+  "generatedAt": "2026-12-17T20:18:16.179Z",
   "weekOf": "17 Dec 2026",
   "totalCount": 10,
   "posts": [
     {
       "n": 1,
-      "slug": "oil-climbs-3-as-shipping-attacks-threate",
+      "slug": "awaiting-world-signal",
       "slot": {
         "day": "Sun",
         "time": "18:00 GST"
@@ -16,19 +16,19 @@
       "typeLabel": "WEEK AHEAD",
       "typeIcon": "🔒",
       "typeAccent": "#A8926A",
-      "room": "risk",
-      "roomColor": "#EF5555",
-      "roomLabel": "RISK · COMPLIANCE",
-      "theme": "oil_energy",
-      "tier": "WEEK AHEAD",
-      "title": "Oil Climbs 3% as Shipping Attacks Threaten Resilient Gulf Flows - WSJ",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcnJfWENLRC1GX0NpQS15S0dfWWFOeXJScy1FNWZBamZhd2lLUXcybm9HTDFER241V0M5Zlk0bTVKVGF5SndLWHJValRoY21MVVVVdXR3dHIzdGEzQWxNZERIYzd0NVloYXMzczh0emZGRy10T2xXdE1ZcTBXLV8yWDBrZ1huUHpXMWFBeW5RbmFCTDIyUDZ3a2Y5b0RINmhYVXNfNmlEOG1TLXozTkpaTmx2X0FMTmtfcEZ2akZrUmJrS2Vh?oc=5",
-      "filenameBase": "post-1-oil-climbs-3-as-shipping-attacks-threate",
-      "photoUrl": "/mics-social-media-engine/photos/world/02_shipping_port.jpg",
-      "stat": "3%",
-      "headlineLine1": "Oil Climbs 3% as Shipping Attacks",
-      "headlineLine2": "Threaten Resilient Gulf Flows",
-      "hoursAgo": 1
+      "room": "world",
+      "roomColor": "#5B8DEE",
+      "roomLabel": "WORLD PULSE",
+      "theme": "geopolitics",
+      "tier": "WEEK AHEAD MACRO",
+      "title": "Awaiting World signal",
+      "sourceUrl": "",
+      "filenameBase": "post-1-awaiting-world-signal",
+      "photoUrl": "/mics-social-media-engine/photos/world/05_world_globe.jpg",
+      "stat": "",
+      "headlineLine1": "Awaiting World signal",
+      "headlineLine2": "",
+      "hoursAgo": null
     },
     {
       "n": 2,
