@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T20:18:16.179Z",
-  "weekOf": "17 Dec 2026",
+  "generatedAt": "2026-12-18T03:57:01.890Z",
+  "weekOf": "18 Dec 2026",
   "totalCount": 10,
   "posts": [
     {
       "n": 1,
-      "slug": "awaiting-world-signal",
+      "slug": "uae-launches-first-legal-excellence-awar",
       "slot": {
         "day": "Sun",
         "time": "18:00 GST"
@@ -19,16 +19,16 @@
       "room": "world",
       "roomColor": "#5B8DEE",
       "roomLabel": "WORLD PULSE",
-      "theme": "geopolitics",
+      "theme": "ai_tech",
       "tier": "WEEK AHEAD MACRO",
-      "title": "Awaiting World signal",
-      "sourceUrl": "",
-      "filenameBase": "post-1-awaiting-world-signal",
-      "photoUrl": "/mics-social-media-engine/photos/world/05_world_globe.jpg",
+      "title": "UAE launches first Legal Excellence Award to tackle AI misuse - Gulf News",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcEJKSVh3T254SUswbElBYTc0TnpJMlFuWThwTHh3cDhhdmNYNG53eXdSS2VDZ2VGbnVBVkhWbnNkNERDVFk1NHJ6bGRuSWhSUmV4emszbWlHRldtdDIxWWM0cDVOUnY0MXptTW9GSDNsOWJvY0VEZ2JGcWpJUGhOaUtLWEY4M1FhVm5uZS10eWVhR3BMQlptWUY2MUlrYlXSAa8BQVVfeXFMTlIwVDk3V0FFQWktVjRzdXVral9RUjFGMzdkWGZCcGtUcTg5LTFEYXB1WElBS3ozS3JRQWRqaUJPQlROUGgtSGhsZl9hMi1ySmNpa0VKcFRWTGMyT3dycTdHWDFFSkFKQ0Vhd1dPeF9XVEZmZmk1c1JSOG5KeHJXbGRRSDBWY2JCci1Ca010elNrVGg4aURIdUVYa0hCY2tjSVJvX0ppYlJubUJTNTBrVQ?oc=5",
+      "filenameBase": "post-1-uae-launches-first-legal-excellence-awar",
+      "photoUrl": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1600&q=80&fit=crop&crop=entropy&auto=format",
       "stat": "",
-      "headlineLine1": "Awaiting World signal",
-      "headlineLine2": "",
-      "hoursAgo": null
+      "headlineLine1": "UAE launches first Legal",
+      "headlineLine2": "Excellence Award to tackle AI misuse",
+      "hoursAgo": 2
     },
     {
       "n": 2,
