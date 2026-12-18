@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-18T17:23:56.507Z",
+  "generatedAt": "2026-12-18T23:21:22.993Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
@@ -17,28 +17,15 @@
     "afterDedup": 170,
     "big4Rejected": 4,
     "englishOnly": 166,
-    "withinRecency": 58,
-    "scored": 58,
-    "passed": 1
+    "withinRecency": 57,
+    "scored": 57,
+    "passed": 0
   },
   "rooms": {
     "growth": [],
     "capital": [],
     "risk": [],
-    "world": [
-      {
-        "title": "UAE launches first Legal Excellence Award to tackle AI misuse - Gulf News",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcEJKSVh3T254SUswbElBYTc0TnpJMlFuWThwTHh3cDhhdmNYNG53eXdSS2VDZ2VGbnVBVkhWbnNkNERDVFk1NHJ6bGRuSWhSUmV4emszbWlHRldtdDIxWWM0cDVOUnY0MXptTW9GSDNsOWJvY0VEZ2JGcWpJUGhOaUtLWEY4M1FhVm5uZS10eWVhR3BMQlptWUY2MUlrYlXSAa8BQVVfeXFMTlIwVDk3V0FFQWktVjRzdXVral9RUjFGMzdkWGZCcGtUcTg5LTFEYXB1WElBS3ozS3JRQWRqaUJPQlROUGgtSGhsZl9hMi1ySmNpa0VKcFRWTGMyT3dycTdHWDFFSkFKQ0Vhd1dPeF9XVEZmZmk1c1JSOG5KeHJXbGRRSDBWY2JCci1Ca010elNrVGg4aURIdUVYa0hCY2tjSVJvX0ppYlJubUJTNTBrVQ?oc=5",
-        "source": "Gulf News",
-        "domain": "gulfnews.com",
-        "date": "2026-12-18",
-        "description": "UAE launches first Legal Excellence Award to tackle AI misuse  Gulf News",
-        "hoursAgo": 15,
-        "score": 7,
-        "topic": "AI & Technology",
-        "origin": "google-news"
-      }
-    ]
+    "world": []
   },
-  "totalCount": 1
+  "totalCount": 0
 }
