@@ -1,24 +1,24 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-19T03:52:50.935Z",
+  "generatedAt": "2026-12-19T09:52:53.133Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 44,
+    "gdelt": 5,
     "googleNews": 150,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 15
   },
   "diagnostic": {
-    "totalFetched": 219,
-    "afterDedup": 198,
-    "big4Rejected": 4,
-    "englishOnly": 178,
-    "withinRecency": 68,
-    "scored": 68,
+    "totalFetched": 180,
+    "afterDedup": 175,
+    "big4Rejected": 3,
+    "englishOnly": 172,
+    "withinRecency": 54,
+    "scored": 54,
     "passed": 0
   },
   "rooms": {
