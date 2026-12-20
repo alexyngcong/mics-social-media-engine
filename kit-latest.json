@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T03:40:50.038Z",
+  "generatedAt": "2026-12-20T09:56:17.882Z",
   "weekOf": "20 Dec 2026",
   "totalCount": 10,
   "posts": [
     {
       "n": 1,
-      "slug": "awaiting-world-signal",
+      "slug": "uae-property-abu-dhabi-branded-residence",
       "slot": {
         "day": "Sun",
         "time": "18:00 GST"
@@ -19,16 +19,16 @@
       "room": "world",
       "roomColor": "#5B8DEE",
       "roomLabel": "WORLD PULSE",
-      "theme": "geopolitics",
+      "theme": "real_estate",
       "tier": "WEEK AHEAD MACRO",
-      "title": "Awaiting World signal",
-      "sourceUrl": "",
-      "filenameBase": "post-1-awaiting-world-signal",
-      "photoUrl": "/mics-social-media-engine/photos/world/05_world_globe.jpg",
-      "stat": "",
-      "headlineLine1": "Awaiting World signal",
-      "headlineLine2": "",
-      "hoursAgo": null
+      "title": "UAE property: Abu Dhabi branded residence sales surge 316% as Dubai market slows - Arabian Business",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSXc5M0J5cEVnblYtUC03OGhOYkJUWWcybTJ1dFlHbDdOYkc2UXhMMXM1ZzFPcTYzODhWd1BzZFlhc00tcFBmT2dBdlRGRDFaRUlmeGVIbG5aR3ZxdUoyVDlYR3hqZ0RGOHdBV2YzLXY5S0NrTVN4RG0wR3kwX3lqaHNIWE9wU2RhdFducFQzMUdDcUNWQlQ3WndWNkNGTEV3NUgxdmlDLXd0QTZnaThZODducW5qaFpKVjFVeWFzZw?oc=5",
+      "filenameBase": "post-1-uae-property-abu-dhabi-branded-residence",
+      "photoUrl": "/mics-social-media-engine/photos/growth/02_abu_dhabi_towers.jpg",
+      "stat": "316%",
+      "headlineLine1": "UAE property: Abu Dhabi branded resi…",
+      "headlineLine2": "sales surge 316% as Dubai market slows",
+      "hoursAgo": 0
     },
     {
       "n": 2,
