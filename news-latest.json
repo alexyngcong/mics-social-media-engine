@@ -1,24 +1,24 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-20T16:50:42.232Z",
+  "generatedAt": "2026-12-20T23:04:03.624Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 6,
+    "gdelt": 0,
     "googleNews": 150,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 15
   },
   "diagnostic": {
-    "totalFetched": 181,
-    "afterDedup": 171,
-    "big4Rejected": 2,
-    "englishOnly": 168,
-    "withinRecency": 32,
-    "scored": 32,
+    "totalFetched": 175,
+    "afterDedup": 169,
+    "big4Rejected": 3,
+    "englishOnly": 166,
+    "withinRecency": 28,
+    "scored": 28,
     "passed": 1
   },
   "rooms": {
@@ -33,7 +33,7 @@
         "domain": "arabianbusiness.com",
         "date": "2026-12-20",
         "description": "UAE property: Abu Dhabi branded residence sales surge 316% as Dubai market slows  Arabian Business",
-        "hoursAgo": 7,
+        "hoursAgo": 13,
         "score": 6,
         "topic": "Global Economic Signals",
         "origin": "google-news"
