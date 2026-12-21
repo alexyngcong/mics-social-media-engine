@@ -1,44 +1,57 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-21T03:58:11.995Z",
+  "generatedAt": "2026-12-21T11:35:52.106Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 9,
+    "gdelt": 0,
     "googleNews": 150,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 15
   },
   "diagnostic": {
-    "totalFetched": 184,
-    "afterDedup": 178,
-    "big4Rejected": 4,
-    "englishOnly": 171,
-    "withinRecency": 35,
-    "scored": 35,
-    "passed": 1
+    "totalFetched": 175,
+    "afterDedup": 171,
+    "big4Rejected": 3,
+    "englishOnly": 168,
+    "withinRecency": 38,
+    "scored": 38,
+    "passed": 2
   },
   "rooms": {
     "growth": [],
-    "capital": [],
+    "capital": [
+      {
+        "title": "Dubai Islamic Bank shareholders approve acquisition of Emirates Islamic, regulatory approvals pending",
+        "url": "https://gulfbusiness.com/en/2026/finance/dubai-islamic-bank-shareholders-approve-acquisition-of-emirates-islamic-regulatory-approvals-pending/",
+        "source": "Gulf Business",
+        "domain": "gulfbusiness.com",
+        "date": "2026-12-21",
+        "description": "The transaction would make DIB the world’s second-largest listed Islamic banking group by total assets, with Emirates NBD holding a 32.5 per cent stake in the enlarged entity",
+        "hoursAgo": 4,
+        "score": 7,
+        "topic": "IPO & M&A",
+        "origin": "uae-rss"
+      }
+    ],
     "risk": [],
     "world": [
       {
-        "title": "UAE property: Abu Dhabi branded residence sales surge 316% as Dubai market slows - Arabian Business",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSXc5M0J5cEVnblYtUC03OGhOYkJUWWcybTJ1dFlHbDdOYkc2UXhMMXM1ZzFPcTYzODhWd1BzZFlhc00tcFBmT2dBdlRGRDFaRUlmeGVIbG5aR3ZxdUoyVDlYR3hqZ0RGOHdBV2YzLXY5S0NrTVN4RG0wR3kwX3lqaHNIWE9wU2RhdFducFQzMUdDcUNWQlQ3WndWNkNGTEV3NUgxdmlDLXd0QTZnaThZODducW5qaFpKVjFVeWFzZw?oc=5",
-        "source": "Arabian Business",
-        "domain": "arabianbusiness.com",
-        "date": "2026-12-20",
-        "description": "UAE property: Abu Dhabi branded residence sales surge 316% as Dubai market slows  Arabian Business",
-        "hoursAgo": 18,
+        "title": "Russia-UAE payments through fintech A7 surge 81.2% to $2.58bn in 2026",
+        "url": "https://gulfbusiness.com/en/2026/finance/russia-uae-payments-through-fintech-a7-surge-81-2-to-2-58bn-in-2026/",
+        "source": "Gulf Business",
+        "domain": "gulfbusiness.com",
+        "date": "2026-12-21",
+        "description": "The growth comes amid strengthening bilateral trade, expanding investment ties and increasing adoption of dirham-denominated settlements and digital assets",
+        "hoursAgo": 6,
         "score": 6,
-        "topic": "Global Economic Signals",
-        "origin": "google-news"
+        "topic": "Digital Transformation",
+        "origin": "uae-rss"
       }
     ]
   },
-  "totalCount": 1
+  "totalCount": 2
 }
