@@ -1,25 +1,25 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-21T11:35:52.106Z",
+  "generatedAt": "2026-12-21T20:48:41.448Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 0,
+    "gdelt": 8,
     "googleNews": 150,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 15
   },
   "diagnostic": {
-    "totalFetched": 175,
-    "afterDedup": 171,
-    "big4Rejected": 3,
-    "englishOnly": 168,
-    "withinRecency": 38,
-    "scored": 38,
-    "passed": 2
+    "totalFetched": 183,
+    "afterDedup": 178,
+    "big4Rejected": 5,
+    "englishOnly": 167,
+    "withinRecency": 48,
+    "scored": 48,
+    "passed": 3
   },
   "rooms": {
     "growth": [],
@@ -31,9 +31,21 @@
         "domain": "gulfbusiness.com",
         "date": "2026-12-21",
         "description": "The transaction would make DIB the world’s second-largest listed Islamic banking group by total assets, with Emirates NBD holding a 32.5 per cent stake in the enlarged entity",
-        "hoursAgo": 4,
+        "hoursAgo": 13,
         "score": 7,
         "topic": "IPO & M&A",
+        "origin": "uae-rss"
+      },
+      {
+        "title": "UAE introduces major corporate reforms to boost business flexibility and attract investment",
+        "url": "https://gulfbusiness.com/en/2026/uae/uae-introduces-major-corporate-reforms-to-boost-business-flexibility-and-attract-investment/",
+        "source": "Gulf Business",
+        "domain": "gulfbusiness.com",
+        "date": "2026-12-21",
+        "description": "The new resolutions enable companies to transfer between financial free zones and the mainland, establish non-profit businesses and diversify their capital structures",
+        "hoursAgo": 7,
+        "score": 6,
+        "topic": "Corporate Finance",
         "origin": "uae-rss"
       }
     ],
@@ -46,12 +58,12 @@
         "domain": "gulfbusiness.com",
         "date": "2026-12-21",
         "description": "The growth comes amid strengthening bilateral trade, expanding investment ties and increasing adoption of dirham-denominated settlements and digital assets",
-        "hoursAgo": 6,
+        "hoursAgo": 16,
         "score": 6,
         "topic": "Digital Transformation",
         "origin": "uae-rss"
       }
     ]
   },
-  "totalCount": 2
+  "totalCount": 3
 }
