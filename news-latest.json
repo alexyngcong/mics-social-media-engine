@@ -1,69 +1,69 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-22T05:33:46.197Z",
+  "generatedAt": "2026-12-22T15:34:03.985Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 0,
+    "gdelt": 45,
     "googleNews": 150,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 15
   },
   "diagnostic": {
-    "totalFetched": 175,
-    "afterDedup": 172,
+    "totalFetched": 220,
+    "afterDedup": 198,
     "big4Rejected": 3,
-    "englishOnly": 169,
-    "withinRecency": 42,
-    "scored": 42,
+    "englishOnly": 176,
+    "withinRecency": 66,
+    "scored": 66,
     "passed": 3
   },
   "rooms": {
-    "growth": [],
-    "capital": [
+    "growth": [
       {
-        "title": "Dubai Islamic Bank shareholders approve acquisition of Emirates Islamic, regulatory approvals pending",
-        "url": "https://gulfbusiness.com/en/2026/finance/dubai-islamic-bank-shareholders-approve-acquisition-of-emirates-islamic-regulatory-approvals-pending/",
+        "title": "UAE legal reform: New rules allow eligible prisoners to apply for release through financial payments",
+        "url": "https://gulfbusiness.com/en/2026/dubai/uae-legal-reform-new-rules-allow-eligible-prisoners-to-apply-for-release-through-financial-payments/",
         "source": "Gulf Business",
         "domain": "gulfbusiness.com",
-        "date": "2026-12-21",
-        "description": "The transaction would make DIB the world’s second-largest listed Islamic banking group by total assets, with Emirates NBD holding a 32.5 per cent stake in the enlarged entity",
-        "hoursAgo": 22,
-        "score": 7,
-        "topic": "IPO & M&A",
+        "date": "2026-12-22",
+        "description": "The amendments, approved alongside two Cabinet resolutions, establish the conditions, procedures and financial requirements governing the new release framework",
+        "hoursAgo": 2,
+        "score": 6,
+        "topic": "Business Expansion",
         "origin": "uae-rss"
       },
       {
-        "title": "UAE introduces major corporate reforms to boost business flexibility and attract investment",
-        "url": "https://gulfbusiness.com/en/2026/uae/uae-introduces-major-corporate-reforms-to-boost-business-flexibility-and-attract-investment/",
+        "title": "Dubai in 2027: New traffic rules, speed limits, air taxis and major road projects",
+        "url": "https://gulfbusiness.com/en/2026/dubai/dubai-in-2027-new-traffic-rules-speed-limits-air-taxis-and-major-road-projects/",
         "source": "Gulf Business",
         "domain": "gulfbusiness.com",
-        "date": "2026-12-21",
-        "description": "The new resolutions enable companies to transfer between financial free zones and the mainland, establish non-profit businesses and diversify their capital structures",
-        "hoursAgo": 16,
+        "date": "2026-12-22",
+        "description": "From the removal of the 20km/h speed buffer to major road upgrades and new mobility solutions, Dubai’s transport landscape is set for significant changes in 2027",
+        "hoursAgo": 7,
         "score": 6,
-        "topic": "Corporate Finance",
+        "topic": "Infrastructure & Logistics",
         "origin": "uae-rss"
       }
     ],
-    "risk": [],
-    "world": [
+    "capital": [],
+    "risk": [
       {
-        "title": "Russia-UAE payments through fintech A7 surge 81.2% to $2.58bn in 2026",
-        "url": "https://gulfbusiness.com/en/2026/finance/russia-uae-payments-through-fintech-a7-surge-81-2-to-2-58bn-in-2026/",
+        "title": "From market expansion to localisation: Inside Cinfa’s Middle East growth strategy",
+        "url": "https://gulfbusiness.com/en/2026/brand-view/from-market-expansion-to-localisation-inside-cinfas-middle-east-growth-strategy/",
         "source": "Gulf Business",
         "domain": "gulfbusiness.com",
-        "date": "2026-12-21",
-        "description": "The growth comes amid strengthening bilateral trade, expanding investment ties and increasing adoption of dirham-denominated settlements and digital assets",
-        "hoursAgo": 24,
-        "score": 6,
-        "topic": "Digital Transformation",
+        "date": "2026-12-22",
+        "description": "Cinfa’s chief international officer Franc Vives Ribera outlines the company’s plans to establish the UAE as its first pharmaceutical localisation hub outside Spain",
+        "hoursAgo": 5,
+        "score": 7,
+        "topic": "Geopolitical Risk",
         "origin": "uae-rss"
       }
-    ]
+    ],
+    "world": []
   },
   "totalCount": 3
 }
