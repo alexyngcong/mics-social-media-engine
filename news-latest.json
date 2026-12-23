@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-23T15:31:08.259Z",
+  "generatedAt": "2026-12-23T21:04:35.387Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
@@ -14,28 +14,15 @@
   },
   "diagnostic": {
     "totalFetched": 175,
-    "afterDedup": 164,
+    "afterDedup": 165,
     "big4Rejected": 3,
-    "englishOnly": 161,
-    "withinRecency": 61,
-    "scored": 61,
-    "passed": 3
+    "englishOnly": 162,
+    "withinRecency": 69,
+    "scored": 69,
+    "passed": 2
   },
   "rooms": {
-    "growth": [
-      {
-        "title": "Dubai real estate: Aldar sells 1,575 homes for $1.5bn in record-breaking launch - Arabian Business",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcTVzZmhNTFc0cG5LMDNVbVdET29RT3JjbkRWTVpvUnd1WTVMSE9SYkR1YVR1MDZVM19pTnNoTVB5RnhuWkU3Z253ZEY3Y01aeUlKbnpQQVNoc2F1VUE5Q3Z0enJaSV9hQ3BFVnVPS2M1THBic1c2UjV0QXU1MWozN05aNTRHYWxUelJCeDhxaFl6ZnNEQW01UzY3RUZ6YWRJMGJ1Z3MyT3FCMzg3TENSY25iNHhEWk5VSDEtcg?oc=5",
-        "source": "Arabian Business",
-        "domain": "arabianbusiness.com",
-        "date": "2026-12-22",
-        "description": "Dubai real estate: Aldar sells 1,575 homes for $1.5bn in record-breaking launch  Arabian Business",
-        "hoursAgo": 20,
-        "score": 7,
-        "topic": "Real Estate & Construction",
-        "origin": "google-news"
-      }
-    ],
+    "growth": [],
     "capital": [],
     "risk": [
       {
@@ -45,7 +32,7 @@
         "domain": "gulfbusiness.com",
         "date": "2026-12-22",
         "description": "Cinfa’s chief international officer Franc Vives Ribera outlines the company’s plans to establish the UAE as its first pharmaceutical localisation hub outside Spain",
-        "hoursAgo": 29,
+        "hoursAgo": 34,
         "score": 6.5,
         "topic": "Geopolitical Risk",
         "origin": "uae-rss"
@@ -59,12 +46,12 @@
         "domain": "app.dealroom.co",
         "date": "2026-12-23",
         "description": "Abu Dhabi's EXG takes 51% of Gulf Energy Maritime in $875M deal  Dealroom",
-        "hoursAgo": 1,
+        "hoursAgo": 7,
         "score": 6,
         "topic": "Global Economic Signals",
         "origin": "google-news"
       }
     ]
   },
-  "totalCount": 3
+  "totalCount": 2
 }
