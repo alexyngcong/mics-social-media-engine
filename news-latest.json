@@ -1,51 +1,39 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-23T04:47:55.912Z",
+  "generatedAt": "2026-12-23T15:31:08.259Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 1,
-    "googleNews": 140,
+    "gdelt": 0,
+    "googleNews": 150,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 15
   },
   "diagnostic": {
-    "totalFetched": 166,
-    "afterDedup": 158,
-    "big4Rejected": 2,
-    "englishOnly": 156,
-    "withinRecency": 56,
-    "scored": 56,
+    "totalFetched": 175,
+    "afterDedup": 164,
+    "big4Rejected": 3,
+    "englishOnly": 161,
+    "withinRecency": 61,
+    "scored": 61,
     "passed": 3
   },
   "rooms": {
     "growth": [
       {
-        "title": "UAE legal reform: New rules allow eligible prisoners to apply for release through financial payments",
-        "url": "https://gulfbusiness.com/en/2026/dubai/uae-legal-reform-new-rules-allow-eligible-prisoners-to-apply-for-release-through-financial-payments/",
-        "source": "Gulf Business",
-        "domain": "gulfbusiness.com",
+        "title": "Dubai real estate: Aldar sells 1,575 homes for $1.5bn in record-breaking launch - Arabian Business",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcTVzZmhNTFc0cG5LMDNVbVdET29RT3JjbkRWTVpvUnd1WTVMSE9SYkR1YVR1MDZVM19pTnNoTVB5RnhuWkU3Z253ZEY3Y01aeUlKbnpQQVNoc2F1VUE5Q3Z0enJaSV9hQ3BFVnVPS2M1THBic1c2UjV0QXU1MWozN05aNTRHYWxUelJCeDhxaFl6ZnNEQW01UzY3RUZ6YWRJMGJ1Z3MyT3FCMzg3TENSY25iNHhEWk5VSDEtcg?oc=5",
+        "source": "Arabian Business",
+        "domain": "arabianbusiness.com",
         "date": "2026-12-22",
-        "description": "The amendments, approved alongside two Cabinet resolutions, establish the conditions, procedures and financial requirements governing the new release framework",
-        "hoursAgo": 15,
-        "score": 6,
-        "topic": "Business Expansion",
-        "origin": "uae-rss"
-      },
-      {
-        "title": "Dubai in 2027: New traffic rules, speed limits, air taxis and major road projects",
-        "url": "https://gulfbusiness.com/en/2026/dubai/dubai-in-2027-new-traffic-rules-speed-limits-air-taxis-and-major-road-projects/",
-        "source": "Gulf Business",
-        "domain": "gulfbusiness.com",
-        "date": "2026-12-22",
-        "description": "From the removal of the 20km/h speed buffer to major road upgrades and new mobility solutions, Dubai’s transport landscape is set for significant changes in 2027",
+        "description": "Dubai real estate: Aldar sells 1,575 homes for $1.5bn in record-breaking launch  Arabian Business",
         "hoursAgo": 20,
-        "score": 6,
-        "topic": "Infrastructure & Logistics",
-        "origin": "uae-rss"
+        "score": 7,
+        "topic": "Real Estate & Construction",
+        "origin": "google-news"
       }
     ],
     "capital": [],
@@ -57,13 +45,26 @@
         "domain": "gulfbusiness.com",
         "date": "2026-12-22",
         "description": "Cinfa’s chief international officer Franc Vives Ribera outlines the company’s plans to establish the UAE as its first pharmaceutical localisation hub outside Spain",
-        "hoursAgo": 18,
-        "score": 7,
+        "hoursAgo": 29,
+        "score": 6.5,
         "topic": "Geopolitical Risk",
         "origin": "uae-rss"
       }
     ],
-    "world": []
+    "world": [
+      {
+        "title": "Abu Dhabi's EXG takes 51% of Gulf Energy Maritime in $875M deal - Dealroom",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM0l6Sm9jMHpNS3E2RmxTVHI0ckJXNTZ6MmtMS1FRbk1kZERmeHNxUDN3Z2tnQUlkM0dfZnpTNGFCTnR4M20yaXBBSjlBbzFtdVdEZnNYUlBQNjREVWxBLXZ3cFFIV3RySHYxd1Y1WkQxZHJvVmVzVUhKS2NlRTNpckdpVGhCLUNnX3ZsdWltSVMtVWZla3hlanVfZw?oc=5",
+        "source": "Dealroom",
+        "domain": "app.dealroom.co",
+        "date": "2026-12-23",
+        "description": "Abu Dhabi's EXG takes 51% of Gulf Energy Maritime in $875M deal  Dealroom",
+        "hoursAgo": 1,
+        "score": 6,
+        "topic": "Global Economic Signals",
+        "origin": "google-news"
+      }
+    ]
   },
   "totalCount": 3
 }
