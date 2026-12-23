@@ -1,24 +1,24 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-22T21:15:29.056Z",
+  "generatedAt": "2026-12-23T04:47:55.912Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 0,
-    "googleNews": 150,
+    "gdelt": 1,
+    "googleNews": 140,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 15
   },
   "diagnostic": {
-    "totalFetched": 175,
-    "afterDedup": 170,
-    "big4Rejected": 3,
-    "englishOnly": 167,
-    "withinRecency": 63,
-    "scored": 63,
+    "totalFetched": 166,
+    "afterDedup": 158,
+    "big4Rejected": 2,
+    "englishOnly": 156,
+    "withinRecency": 56,
+    "scored": 56,
     "passed": 3
   },
   "rooms": {
@@ -30,7 +30,7 @@
         "domain": "gulfbusiness.com",
         "date": "2026-12-22",
         "description": "The amendments, approved alongside two Cabinet resolutions, establish the conditions, procedures and financial requirements governing the new release framework",
-        "hoursAgo": 8,
+        "hoursAgo": 15,
         "score": 6,
         "topic": "Business Expansion",
         "origin": "uae-rss"
@@ -42,7 +42,7 @@
         "domain": "gulfbusiness.com",
         "date": "2026-12-22",
         "description": "From the removal of the 20km/h speed buffer to major road upgrades and new mobility solutions, Dubai’s transport landscape is set for significant changes in 2027",
-        "hoursAgo": 13,
+        "hoursAgo": 20,
         "score": 6,
         "topic": "Infrastructure & Logistics",
         "origin": "uae-rss"
@@ -57,7 +57,7 @@
         "domain": "gulfbusiness.com",
         "date": "2026-12-22",
         "description": "Cinfa’s chief international officer Franc Vives Ribera outlines the company’s plans to establish the UAE as its first pharmaceutical localisation hub outside Spain",
-        "hoursAgo": 11,
+        "hoursAgo": 18,
         "score": 7,
         "topic": "Geopolitical Risk",
         "origin": "uae-rss"
