@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T03:58:43.619Z",
-  "weekOf": "21 Dec 2026",
+  "generatedAt": "2026-12-24T04:54:22.456Z",
+  "weekOf": "24 Dec 2026",
   "totalCount": 10,
   "posts": [
     {
       "n": 1,
-      "slug": "uae-property-abu-dhabi-branded-residence",
+      "slug": "from-market-expansion-to-localisation-in",
       "slot": {
         "day": "Sun",
         "time": "18:00 GST"
@@ -16,19 +16,19 @@
       "typeLabel": "WEEK AHEAD",
       "typeIcon": "🔒",
       "typeAccent": "#A8926A",
-      "room": "world",
-      "roomColor": "#5B8DEE",
-      "roomLabel": "WORLD PULSE",
-      "theme": "real_estate",
-      "tier": "WEEK AHEAD MACRO",
-      "title": "UAE property: Abu Dhabi branded residence sales surge 316% as Dubai market slows - Arabian Business",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSXc5M0J5cEVnblYtUC03OGhOYkJUWWcybTJ1dFlHbDdOYkc2UXhMMXM1ZzFPcTYzODhWd1BzZFlhc00tcFBmT2dBdlRGRDFaRUlmeGVIbG5aR3ZxdUoyVDlYR3hqZ0RGOHdBV2YzLXY5S0NrTVN4RG0wR3kwX3lqaHNIWE9wU2RhdFducFQzMUdDcUNWQlQ3WndWNkNGTEV3NUgxdmlDLXd0QTZnaThZODducW5qaFpKVjFVeWFzZw?oc=5",
-      "filenameBase": "post-1-uae-property-abu-dhabi-branded-residence",
-      "photoUrl": "/mics-social-media-engine/photos/growth/02_abu_dhabi_towers.jpg",
-      "stat": "316%",
-      "headlineLine1": "UAE property: Abu Dhabi branded resi…",
-      "headlineLine2": "sales surge 316% as Dubai market slows",
-      "hoursAgo": 18
+      "room": "risk",
+      "roomColor": "#EF5555",
+      "roomLabel": "RISK · COMPLIANCE",
+      "theme": "growth_expansion",
+      "tier": "WEEK AHEAD",
+      "title": "From market expansion to localisation: Inside Cinfa’s Middle East growth strategy",
+      "sourceUrl": "https://gulfbusiness.com/en/2026/brand-view/from-market-expansion-to-localisation-inside-cinfas-middle-east-growth-strategy/",
+      "filenameBase": "post-1-from-market-expansion-to-localisation-in",
+      "photoUrl": "/mics-social-media-engine/photos/growth/01_dubai_skyline_night.jpg",
+      "stat": "",
+      "headlineLine1": "From market expansion to localisation:",
+      "headlineLine2": "Inside Cinfa’s Middle East growth st…",
+      "hoursAgo": 42
     },
     {
       "n": 2,
