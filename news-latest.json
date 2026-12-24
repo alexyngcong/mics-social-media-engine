@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-23T21:04:35.387Z",
+  "generatedAt": "2026-12-24T04:54:03.794Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
@@ -14,12 +14,12 @@
   },
   "diagnostic": {
     "totalFetched": 175,
-    "afterDedup": 165,
+    "afterDedup": 166,
     "big4Rejected": 3,
-    "englishOnly": 162,
-    "withinRecency": 69,
-    "scored": 69,
-    "passed": 2
+    "englishOnly": 163,
+    "withinRecency": 68,
+    "scored": 68,
+    "passed": 1
   },
   "rooms": {
     "growth": [],
@@ -32,26 +32,13 @@
         "domain": "gulfbusiness.com",
         "date": "2026-12-22",
         "description": "Cinfa’s chief international officer Franc Vives Ribera outlines the company’s plans to establish the UAE as its first pharmaceutical localisation hub outside Spain",
-        "hoursAgo": 34,
+        "hoursAgo": 42,
         "score": 6.5,
         "topic": "Geopolitical Risk",
         "origin": "uae-rss"
       }
     ],
-    "world": [
-      {
-        "title": "Abu Dhabi's EXG takes 51% of Gulf Energy Maritime in $875M deal - Dealroom",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNM0l6Sm9jMHpNS3E2RmxTVHI0ckJXNTZ6MmtMS1FRbk1kZERmeHNxUDN3Z2tnQUlkM0dfZnpTNGFCTnR4M20yaXBBSjlBbzFtdVdEZnNYUlBQNjREVWxBLXZ3cFFIV3RySHYxd1Y1WkQxZHJvVmVzVUhKS2NlRTNpckdpVGhCLUNnX3ZsdWltSVMtVWZla3hlanVfZw?oc=5",
-        "source": "Dealroom",
-        "domain": "app.dealroom.co",
-        "date": "2026-12-23",
-        "description": "Abu Dhabi's EXG takes 51% of Gulf Energy Maritime in $875M deal  Dealroom",
-        "hoursAgo": 7,
-        "score": 6,
-        "topic": "Global Economic Signals",
-        "origin": "google-news"
-      }
-    ]
+    "world": []
   },
-  "totalCount": 2
+  "totalCount": 1
 }
