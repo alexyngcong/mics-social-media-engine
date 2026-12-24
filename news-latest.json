@@ -1,44 +1,31 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-24T04:54:03.794Z",
+  "generatedAt": "2026-12-24T15:26:19.861Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 0,
+    "gdelt": 98,
     "googleNews": 150,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 15
   },
   "diagnostic": {
-    "totalFetched": 175,
-    "afterDedup": 166,
+    "totalFetched": 273,
+    "afterDedup": 229,
     "big4Rejected": 3,
-    "englishOnly": 163,
-    "withinRecency": 68,
-    "scored": 68,
-    "passed": 1
+    "englishOnly": 197,
+    "withinRecency": 96,
+    "scored": 96,
+    "passed": 0
   },
   "rooms": {
     "growth": [],
     "capital": [],
-    "risk": [
-      {
-        "title": "From market expansion to localisation: Inside Cinfa’s Middle East growth strategy",
-        "url": "https://gulfbusiness.com/en/2026/brand-view/from-market-expansion-to-localisation-inside-cinfas-middle-east-growth-strategy/",
-        "source": "Gulf Business",
-        "domain": "gulfbusiness.com",
-        "date": "2026-12-22",
-        "description": "Cinfa’s chief international officer Franc Vives Ribera outlines the company’s plans to establish the UAE as its first pharmaceutical localisation hub outside Spain",
-        "hoursAgo": 42,
-        "score": 6.5,
-        "topic": "Geopolitical Risk",
-        "origin": "uae-rss"
-      }
-    ],
+    "risk": [],
     "world": []
   },
-  "totalCount": 1
+  "totalCount": 0
 }
