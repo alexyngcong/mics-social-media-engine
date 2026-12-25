@@ -1,31 +1,44 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-25T15:29:08.500Z",
+  "generatedAt": "2026-12-25T21:06:45.519Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 0,
+    "gdelt": 1,
     "googleNews": 150,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 15
   },
   "diagnostic": {
-    "totalFetched": 175,
+    "totalFetched": 176,
     "afterDedup": 163,
-    "big4Rejected": 2,
-    "englishOnly": 161,
-    "withinRecency": 49,
-    "scored": 49,
-    "passed": 0
+    "big4Rejected": 3,
+    "englishOnly": 160,
+    "withinRecency": 48,
+    "scored": 48,
+    "passed": 1
   },
   "rooms": {
     "growth": [],
     "capital": [],
     "risk": [],
-    "world": []
+    "world": [
+      {
+        "title": "Abu Dhabi commodities giant expands into India with $1.25 billion energy deal after acquiring African copper and tin assets - Business Insider Africa",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMWl1RmY5SmFZU2p5SmttRzNvNnRmc1V5eUkzSkN5V0d1T2dac3pZQnVkTHVPT2ZQYXV2M05pcERvTExFdm92Y043N0lhSTRjNV9nUGp2SmxkTTV5cEtsSzVsVTFzbHNuSHZEOEV3YTB4d2hpUktlSFJST1h6eG5zdzdILU9hd25LLUlZdHNSX1QzUHJXZGRBUm44ZE1kQjA0MkVobElsZTFtZ2lMN2QweThYYjlyb0JHYl9NT3VFMHh1MGdFUzV1VnV4bEhWZGNBUG1LTQ?oc=5",
+        "source": "Business Insider Africa",
+        "domain": "africa.businessinsider.com",
+        "date": "2026-12-25",
+        "description": "Abu Dhabi commodities giant expands into India with $1.25 billion energy deal after acquiring African copper and tin assets  Business Insider Africa",
+        "hoursAgo": 10,
+        "score": 6,
+        "topic": "Global Economic Signals",
+        "origin": "google-news"
+      }
+    ]
   },
-  "totalCount": 0
+  "totalCount": 1
 }
