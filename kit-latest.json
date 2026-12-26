@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T15:29:25.054Z",
-  "weekOf": "25 Dec 2026",
+  "generatedAt": "2026-12-26T04:37:19.362Z",
+  "weekOf": "26 Dec 2026",
   "totalCount": 10,
   "posts": [
     {
       "n": 1,
-      "slug": "awaiting-world-signal",
+      "slug": "abu-dhabi-commodities-giant-expands-into",
       "slot": {
         "day": "Sun",
         "time": "18:00 GST"
@@ -21,14 +21,14 @@
       "roomLabel": "WORLD PULSE",
       "theme": "geopolitics",
       "tier": "WEEK AHEAD MACRO",
-      "title": "Awaiting World signal",
-      "sourceUrl": "",
-      "filenameBase": "post-1-awaiting-world-signal",
-      "photoUrl": "/mics-social-media-engine/photos/world/05_world_globe.jpg",
-      "stat": "",
-      "headlineLine1": "Awaiting World signal",
-      "headlineLine2": "",
-      "hoursAgo": null
+      "title": "Abu Dhabi commodities giant expands into India with $1.25 billion energy deal after acquiring African copper and tin assets - Business Insider Africa",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMWl1RmY5SmFZU2p5SmttRzNvNnRmc1V5eUkzSkN5V0d1T2dac3pZQnVkTHVPT2ZQYXV2M05pcERvTExFdm92Y043N0lhSTRjNV9nUGp2SmxkTTV5cEtsSzVsVTFzbHNuSHZEOEV3YTB4d2hpUktlSFJST1h6eG5zdzdILU9hd25LLUlZdHNSX1QzUHJXZGRBUm44ZE1kQjA0MkVobElsZTFtZ2lMN2QweThYYjlyb0JHYl9NT3VFMHh1MGdFUzV1VnV4bEhWZGNBUG1LTQ?oc=5",
+      "filenameBase": "post-1-abu-dhabi-commodities-giant-expands-into",
+      "photoUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1600&q=80&fit=crop&crop=entropy&auto=format",
+      "stat": "$1.25B",
+      "headlineLine1": "Abu Dhabi commodities giant expands …",
+      "headlineLine2": "billion energy deal after acquiring …",
+      "hoursAgo": 18
     },
     {
       "n": 2,
