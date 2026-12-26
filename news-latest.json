@@ -1,24 +1,24 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-25T21:06:45.519Z",
+  "generatedAt": "2026-12-26T04:37:01.845Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 1,
+    "gdelt": 0,
     "googleNews": 150,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 15
   },
   "diagnostic": {
-    "totalFetched": 176,
-    "afterDedup": 163,
+    "totalFetched": 175,
+    "afterDedup": 168,
     "big4Rejected": 3,
-    "englishOnly": 160,
-    "withinRecency": 48,
-    "scored": 48,
+    "englishOnly": 165,
+    "withinRecency": 50,
+    "scored": 50,
     "passed": 1
   },
   "rooms": {
@@ -33,7 +33,7 @@
         "domain": "africa.businessinsider.com",
         "date": "2026-12-25",
         "description": "Abu Dhabi commodities giant expands into India with $1.25 billion energy deal after acquiring African copper and tin assets  Business Insider Africa",
-        "hoursAgo": 10,
+        "hoursAgo": 18,
         "score": 6,
         "topic": "Global Economic Signals",
         "origin": "google-news"
