@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-26T19:56:33.530Z",
+  "generatedAt": "2026-12-26T23:24:28.265Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
@@ -14,11 +14,11 @@
   },
   "diagnostic": {
     "totalFetched": 175,
-    "afterDedup": 165,
+    "afterDedup": 163,
     "big4Rejected": 3,
-    "englishOnly": 162,
-    "withinRecency": 36,
-    "scored": 36,
+    "englishOnly": 160,
+    "withinRecency": 35,
+    "scored": 35,
     "passed": 0
   },
   "rooms": {
