@@ -1,25 +1,25 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-27T04:19:55.642Z",
+  "generatedAt": "2026-12-27T15:04:07.659Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 0,
+    "gdelt": 88,
     "googleNews": 150,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 15
   },
   "diagnostic": {
-    "totalFetched": 175,
-    "afterDedup": 165,
+    "totalFetched": 263,
+    "afterDedup": 217,
     "big4Rejected": 3,
-    "englishOnly": 162,
-    "withinRecency": 37,
-    "scored": 37,
-    "passed": 1
+    "englishOnly": 196,
+    "withinRecency": 60,
+    "scored": 60,
+    "passed": 2
   },
   "rooms": {
     "growth": [],
@@ -33,12 +33,24 @@
         "domain": "gulfnews.com",
         "date": "2026-12-27",
         "description": "NRIs: Own property in Dubai? India’s December 31 tax deadline nears  Gulf News",
-        "hoursAgo": 4,
+        "hoursAgo": 14,
         "score": 7,
+        "topic": "Global Economic Signals",
+        "origin": "google-news"
+      },
+      {
+        "title": "Dubai amends rental law: What landlords and tenants need to know ahead of 2027 - Gulf Business",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdFJJU0FmOHRGNHZMTDYzUUxtQVFtOWRiVGRzQnRMTFdZV2ZpNjBsZ1FHLXJvRG5CaE5JTENsMTZzUDRjRVJIanV1VWx2YmQ1VFVVUkU0MHhlekM5VjBZcC0zNEhWX0tVTl9MX2FMeE9zMGk0MVpORzd6eGlzYkt6eFlpQ0xuaTFMR0tGdjF1YWtMSmlxWmZVNzZqdVVxU2I5LUd0cFBuUnBOcjVSUTFxek5YVFpicmkzLThRbzF0Y28zNm5uNVB3Q3BEeF9XMEU?oc=5",
+        "source": "Gulf Business",
+        "domain": "gulfbusiness.com",
+        "date": "2026-12-27",
+        "description": "Dubai amends rental law: What landlords and tenants need to know ahead of 2027  Gulf Business",
+        "hoursAgo": 7,
+        "score": 6,
         "topic": "Global Economic Signals",
         "origin": "google-news"
       }
     ]
   },
-  "totalCount": 1
+  "totalCount": 2
 }
