@@ -1,29 +1,42 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-28T04:48:13.674Z",
+  "generatedAt": "2026-12-28T18:33:17.170Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 100,
-    "googleNews": 150,
+    "gdelt": 0,
+    "googleNews": 90,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 15
   },
   "diagnostic": {
-    "totalFetched": 275,
-    "afterDedup": 213,
-    "big4Rejected": 6,
-    "englishOnly": 183,
-    "withinRecency": 50,
-    "scored": 50,
-    "passed": 4
+    "totalFetched": 115,
+    "afterDedup": 105,
+    "big4Rejected": 4,
+    "englishOnly": 101,
+    "withinRecency": 36,
+    "scored": 36,
+    "passed": 5
   },
   "rooms": {
     "growth": [],
-    "capital": [],
+    "capital": [
+      {
+        "title": "UAE economic growth forecast to jump from 1.3% to 9.4% in 2027 - Gulf News",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRDV3TFNlMkJIOC1ZYTZQRVNhS3FDbDdOLUM1bHUzY01EaEMxMUlKcko0ZTNoMmExUHg2VGdjX1F0d0RUcVIzS19LM1o4Y2JaUjB1QzdFTmF1M01Tc1p6TzJaUHFRNzAzVjlsZXNzdEh1MUh1RDc4WHpWN2FEV3BGMVJrZlRvdXVYaHI4M2NrcnRPMnZHcHM4dGZCd9IBqwFBVV95cUxQQ1c2aU1yUnhQbnlReUNTV1Q3b0pRa3J6SHdWa3NsRVpDVzM4ZDl2cVBJS25kYmpqNFZCclVsdzQ0YXlRWW9pTDV0LUJjZ0Ryc0NJLUZrUVVQaWlxOEtRUHJ2THZTQ09GVmhuejVLLVBQejkwSm1BM0tpZ0luZ3Vndk1Ha2Jib0NKQ3BHUGtvOGVnZkdOblBnUTAzeHhUQ1FIUUhZa3NNMGQ0WDQ?oc=5",
+        "source": "Gulf News",
+        "domain": "gulfnews.com",
+        "date": "2026-12-28",
+        "description": "UAE economic growth forecast to jump from 1.3% to 9.4% in 2027  Gulf News",
+        "hoursAgo": 2,
+        "score": 6,
+        "topic": "Market Trends",
+        "origin": "google-news"
+      }
+    ],
     "risk": [],
     "world": [
       {
@@ -33,49 +46,48 @@
         "domain": "gulfbusiness.com",
         "date": "2026-12-27",
         "description": "Dubai’s RTA unveils UAE-first corporate hub as AI technology promises 50% faster vehicle inspections  Gulf Business",
-        "hoursAgo": 13,
+        "hoursAgo": 23,
         "score": 7,
         "topic": "AI & Technology",
         "origin": "google-news"
       },
       {
-        "title": "NRIs: Own property in Dubai? India’s December 31 tax deadline nears - Gulf News",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUWdERDdlX3RHRnJSV29BS3drX0ZkaWFlLWkyTko0SWhjalVBRzljcWZadUFHOERtTTdNZFVuajVQZzdxM3pmQXhtdnlWS3cyZzM2TjhGMERSWGxqY3lnVTJ6SFVpeWVEOEdZTV9sTjR5emM1ck5fRDhILUdNd1R1OV8wanlvUEQ5dGw5MUhRM1UycWFMMFJNXzQ3SVRmdWRFODZlbUdUcUwtR0ZmX0VGc2t3Wm03QdIByAFBVV95cUxPcXpqeHlkOGJkU0o4YjIyZFhQRkkzanpsODNfVW5BWXpRSmI5aHdWZTFQSmo4dXJ0YWtPVF9oSFB3ajBNMExocl92X2NmODhfOUNIREh1bjRkVDA4UVJaY1praWhKTEVQWVA0M25pLTFoT0NrTnVEalgyTUhNYzlEZEZZOVhHeU5nQVFEQUpSZS1meHIxYzFJTHVfUmU2V0V5N01SbzVSRVRUU0VpZGZ4RTNkdVFNWnN3QnprSmxpY1o5aW1MZDFqbQ?oc=5",
-        "source": "Gulf News",
-        "domain": "gulfnews.com",
-        "date": "2026-12-27",
-        "description": "NRIs: Own property in Dubai? India’s December 31 tax deadline nears  Gulf News",
-        "hoursAgo": 28,
-        "score": 6.5,
-        "topic": "Global Economic Signals",
+        "title": "UAE and Neol sign MoU to pilot AI-based talent and labour market analytics platform - Gulf Today",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVDY1V1otQzNmcERHREp1dHRvSHlWSHJkbFhXVFF5N3cxLUVRSjdicnRtakxjTWZ6UzFtTnh3RHRobHhBcE1GSWtVSlVISUJCMk13VktxUUF4OGluSmFSRDR3NGl5RXA1V0NiUlR4bGFYQ3ktcEhva2NBTExUa3ZkcFI0dTZUMzBzdlBFYXZId3I2LUt2dTlEV3dTU0VEVFpselpBZG1aNjl3MkZCbTVIc0ZlTzJUTnVOOW1NU1diUjlpUQ?oc=5",
+        "source": "Gulf Today",
+        "domain": "gulftoday.ae",
+        "date": "2026-12-28",
+        "description": "UAE and Neol sign MoU to pilot AI-based talent and labour market analytics platform  Gulf Today",
+        "hoursAgo": 1,
+        "score": 6,
+        "topic": "AI & Technology",
         "origin": "google-news"
       },
       {
-        "title": "UAE NYE 2027 : Record - Breaking Fireworks and Drone Shows Across Seven Emirates",
-        "url": "https://gulfnews.com/uae/nye-2027-uae-targets-world-records-with-70-minute-fireworks-4000-drones-1.500797619",
-        "source": "Gulf News",
-        "domain": "gulfnews.com",
-        "date": "2026-12-27",
-        "description": "UAE NYE 2027 : Record - Breaking Fireworks and Drone Shows Across Seven Emirates",
-        "imageUrl": "https://media.assettype.com/gulfnews%2F2026-12-27%2F6vc2tazy%2Fxez0a1qm1ka1hj3pn.jpg?&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+        "title": "New chapter for UAE aviation: IACT signs first AeroVal agreement with Hayways",
+        "url": "https://gulfbusiness.com/en/2026/aviation/new-chapter-for-uae-aviation-iact-signs-first-aeroval-agreement-with-hayways/",
+        "source": "Gulf Business",
+        "domain": "gulfbusiness.com",
+        "date": "2026-12-28",
+        "description": "The agreement marks a major milestone for IACT’s AeroVal programme, bringing its aviation safety evaluation framework into operational implementation",
         "hoursAgo": 10,
         "score": 6,
         "topic": "Global Economic Signals",
-        "origin": "gdelt"
+        "origin": "uae-rss"
       },
       {
-        "title": "Dubai amends rental law: What landlords and tenants need to know ahead of 2027 - Gulf Business",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdFJJU0FmOHRGNHZMTDYzUUxtQVFtOWRiVGRzQnRMTFdZV2ZpNjBsZ1FHLXJvRG5CaE5JTENsMTZzUDRjRVJIanV1VWx2YmQ1VFVVUkU0MHhlekM5VjBZcC0zNEhWX0tVTl9MX2FMeE9zMGk0MVpORzd6eGlzYkt6eFlpQ0xuaTFMR0tGdjF1YWtMSmlxWmZVNzZqdVVxU2I5LUd0cFBuUnBOcjVSUTFxek5YVFpicmkzLThRbzF0Y28zNm5uNVB3Q3BEeF9XMEU?oc=5",
+        "title": "Saudi Arabia opens Hajj 2027 registration, package bookings start December 30",
+        "url": "https://gulfbusiness.com/en/2026/saudi-arabia/saudi-arabia-opens-hajj-2027-registration-package-bookings-start-december-30/",
         "source": "Gulf Business",
         "domain": "gulfbusiness.com",
-        "date": "2026-12-27",
-        "description": "Dubai amends rental law: What landlords and tenants need to know ahead of 2027  Gulf Business",
-        "hoursAgo": 21,
+        "date": "2026-12-28",
+        "description": "Citizens and legal residents can register through Nusuk, with priority given to first-time pilgrims",
+        "hoursAgo": 13,
         "score": 6,
         "topic": "Global Economic Signals",
-        "origin": "google-news"
+        "origin": "uae-rss"
       }
     ]
   },
-  "totalCount": 4
+  "totalCount": 5
 }
