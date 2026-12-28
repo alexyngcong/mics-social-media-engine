@@ -1,25 +1,25 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-27T20:21:40.432Z",
+  "generatedAt": "2026-12-28T04:48:13.674Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 5,
+    "gdelt": 100,
     "googleNews": 150,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 15
   },
   "diagnostic": {
-    "totalFetched": 180,
-    "afterDedup": 168,
-    "big4Rejected": 3,
-    "englishOnly": 165,
-    "withinRecency": 32,
-    "scored": 32,
-    "passed": 3
+    "totalFetched": 275,
+    "afterDedup": 213,
+    "big4Rejected": 6,
+    "englishOnly": 183,
+    "withinRecency": 50,
+    "scored": 50,
+    "passed": 4
   },
   "rooms": {
     "growth": [],
@@ -28,12 +28,12 @@
     "world": [
       {
         "title": "Dubai’s RTA unveils UAE-first corporate hub as AI technology promises 50% faster vehicle inspections - Gulf Business",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYW91Q2tNUnhBX2NvMHNkWVBCODdaWGpUbVBpMWtqdFNNS2FQaWoxb0M0VkI5OHRTc2h1ckl6LXJrQl9JajFzT1gwNFRNNU1keUh5Z29QZ2FROFc3N1RCUzVLaFRpd2NGc01qTnFBMnRfczJRR3A1SGYyTnFmblUwVV96aDJFaktCNElKUkdwNDZuQ2QtczdUTzMwVXJiOHZSS0xQS2hhRWZXRTFHcnVRc3ItRl9pM21CMktObEtXR3BPaXRYVG5vS0F5MUNUelhzMEpoNG8xRVl5Zw?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaWNkREQ2NUUwdjloUlRwV1l5ZERWSG03VGhLbnFYSTVDd1ZSSk43dEphOGU3YTQzMTZhVG9fVGVTcng5ak1tMWFkRlU0bmtZSFRUQmYwa1NNU2FVZjhtaHNUM0VPbm51TXhCOGs4N0RMcld3bXBlVkRGcmM3Y2xVLThJOWlwZ0pjRHczMDBfdUdwdlAzazFuT2VEejlVMXNVZ2tibkR5aDlDd2hwUS1xVDYxZzZ0cUNLSy14SFdBbV9WajRpcmZNT040dEN1TmN5ZW5ldkZB?oc=5",
         "source": "Gulf Business",
         "domain": "gulfbusiness.com",
         "date": "2026-12-27",
         "description": "Dubai’s RTA unveils UAE-first corporate hub as AI technology promises 50% faster vehicle inspections  Gulf Business",
-        "hoursAgo": 4,
+        "hoursAgo": 13,
         "score": 7,
         "topic": "AI & Technology",
         "origin": "google-news"
@@ -45,10 +45,23 @@
         "domain": "gulfnews.com",
         "date": "2026-12-27",
         "description": "NRIs: Own property in Dubai? India’s December 31 tax deadline nears  Gulf News",
-        "hoursAgo": 20,
-        "score": 7,
+        "hoursAgo": 28,
+        "score": 6.5,
         "topic": "Global Economic Signals",
         "origin": "google-news"
+      },
+      {
+        "title": "UAE NYE 2027 : Record - Breaking Fireworks and Drone Shows Across Seven Emirates",
+        "url": "https://gulfnews.com/uae/nye-2027-uae-targets-world-records-with-70-minute-fireworks-4000-drones-1.500797619",
+        "source": "Gulf News",
+        "domain": "gulfnews.com",
+        "date": "2026-12-27",
+        "description": "UAE NYE 2027 : Record - Breaking Fireworks and Drone Shows Across Seven Emirates",
+        "imageUrl": "https://media.assettype.com/gulfnews%2F2026-12-27%2F6vc2tazy%2Fxez0a1qm1ka1hj3pn.jpg?&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+        "hoursAgo": 10,
+        "score": 6,
+        "topic": "Global Economic Signals",
+        "origin": "gdelt"
       },
       {
         "title": "Dubai amends rental law: What landlords and tenants need to know ahead of 2027 - Gulf Business",
@@ -57,12 +70,12 @@
         "domain": "gulfbusiness.com",
         "date": "2026-12-27",
         "description": "Dubai amends rental law: What landlords and tenants need to know ahead of 2027  Gulf Business",
-        "hoursAgo": 12,
+        "hoursAgo": 21,
         "score": 6,
         "topic": "Global Economic Signals",
         "origin": "google-news"
       }
     ]
   },
-  "totalCount": 3
+  "totalCount": 4
 }
