@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-29T02:46:37.867Z",
+  "generatedAt": "2026-12-29T12:00:39.832Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
@@ -14,16 +14,28 @@
   },
   "diagnostic": {
     "totalFetched": 175,
-    "afterDedup": 162,
-    "big4Rejected": 3,
+    "afterDedup": 163,
+    "big4Rejected": 4,
     "englishOnly": 159,
-    "withinRecency": 43,
-    "scored": 43,
-    "passed": 5
+    "withinRecency": 49,
+    "scored": 49,
+    "passed": 6
   },
   "rooms": {
     "growth": [],
     "capital": [
+      {
+        "title": "UAE economy to grow 9.4% in 2027, Central Bank forecasts - Gulf Business",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR3hDUVJJMFhkUmdjTk9VLTBhamdyNzgyZFJlckRYVkxmNk5zRV9NbENFeUlZYmtKRFpVellLMmFVODVxYXlWMWlua2VBeUpzR3BFRVAyNUg5U2YycWh3b2o2S3pSeEhTSDlYa1g5TnZFSDVBY1RSVVcxNnl6eHJwcXh1bk11NXZEMmVBaFZGR0dfcDlpZktyTm9mNnM?oc=5",
+        "source": "Gulf Business",
+        "domain": "gulfbusiness.com",
+        "date": "2026-12-29",
+        "description": "UAE economy to grow 9.4% in 2027, Central Bank forecasts  Gulf Business",
+        "hoursAgo": 6,
+        "score": 6,
+        "topic": "Banking & Rates",
+        "origin": "google-news"
+      },
       {
         "title": "UAE economic growth forecast to jump from 1.3% to 9.4% in 2027 - Gulf News",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRDV3TFNlMkJIOC1ZYTZQRVNhS3FDbDdOLUM1bHUzY01EaEMxMUlKcko0ZTNoMmExUHg2VGdjX1F0d0RUcVIzS19LM1o4Y2JaUjB1QzdFTmF1M01Tc1p6TzJaUHFRNzAzVjlsZXNzdEh1MUh1RDc4WHpWN2FEV3BGMVJrZlRvdXVYaHI4M2NrcnRPMnZHcHM4dGZCd9IBqwFBVV95cUxQQ1c2aU1yUnhQbnlReUNTV1Q3b0pRa3J6SHdWa3NsRVpDVzM4ZDl2cVBJS25kYmpqNFZCclVsdzQ0YXlRWW9pTDV0LUJjZ0Ryc0NJLUZrUVVQaWlxOEtRUHJ2THZTQ09GVmhuejVLLVBQejkwSm1BM0tpZ0luZ3Vndk1Ha2Jib0NKQ3BHUGtvOGVnZkdOblBnUTAzeHhUQ1FIUUhZa3NNMGQ0WDQ?oc=5",
@@ -31,13 +43,26 @@
         "domain": "gulfnews.com",
         "date": "2026-12-28",
         "description": "UAE economic growth forecast to jump from 1.3% to 9.4% in 2027  Gulf News",
-        "hoursAgo": 10,
+        "hoursAgo": 20,
         "score": 6,
         "topic": "Market Trends",
         "origin": "google-news"
       }
     ],
-    "risk": [],
+    "risk": [
+      {
+        "title": "Saudi Arabia issues visa overstay warning: SAR50,000 fine, six months in jail and deportation",
+        "url": "https://gulfbusiness.com/en/2026/saudi-arabia/saudi-arabia-issues-visa-overstay-warning-sar50000-fine-six-months-in-jail-and-deportation/",
+        "source": "Gulf Business",
+        "domain": "gulfbusiness.com",
+        "date": "2026-12-29",
+        "description": "Saudi Arabia is tightening visa compliance with hefty penalties for overstayers while introducing more flexible tourist visa rules. Meanwhile, Saudi passport holders can now travel to Serbia without an entry visa",
+        "hoursAgo": 3,
+        "score": 6,
+        "topic": "Tax & Regulatory",
+        "origin": "uae-rss"
+      }
+    ],
     "world": [
       {
         "title": "Dubai’s RTA unveils UAE-first corporate hub as AI technology promises 50% faster vehicle inspections - Gulf Business",
@@ -46,8 +71,20 @@
         "domain": "gulfbusiness.com",
         "date": "2026-12-27",
         "description": "Dubai’s RTA unveils UAE-first corporate hub as AI technology promises 50% faster vehicle inspections  Gulf Business",
-        "hoursAgo": 31,
+        "hoursAgo": 41,
         "score": 6.5,
+        "topic": "AI & Technology",
+        "origin": "google-news"
+      },
+      {
+        "title": "UAE and Neol sign MoU to pilot AI-based talent and labour market analytics platform - Gulf Today",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVDY1V1otQzNmcERHREp1dHRvSHlWSHJkbFhXVFF5N3cxLUVRSjdicnRtakxjTWZ6UzFtTnh3RHRobHhBcE1GSWtVSlVISUJCMk13VktxUUF4OGluSmFSRDR3NGl5RXA1V0NiUlR4bGFYQ3ktcEhva2NBTExUa3ZkcFI0dTZUMzBzdlBFYXZId3I2LUt2dTlEV3dTU0VEVFpselpBZG1aNjl3MkZCbTVIc0ZlTzJUTnVOOW1NU1diUjlpUQ?oc=5",
+        "source": "Gulf Today",
+        "domain": "gulftoday.ae",
+        "date": "2026-12-28",
+        "description": "UAE and Neol sign MoU to pilot AI-based talent and labour market analytics platform  Gulf Today",
+        "hoursAgo": 18,
+        "score": 6,
         "topic": "AI & Technology",
         "origin": "google-news"
       },
@@ -58,36 +95,12 @@
         "domain": "gulfnews.com",
         "date": "2026-12-27",
         "description": "NRIs: Own property in Dubai? India’s December 31 tax deadline nears  Gulf News",
-        "hoursAgo": 50,
+        "hoursAgo": 59,
         "score": 6,
         "topic": "Global Economic Signals",
         "origin": "google-news"
-      },
-      {
-        "title": "New chapter for UAE aviation: IACT signs first AeroVal agreement with Hayways",
-        "url": "https://gulfbusiness.com/en/2026/aviation/new-chapter-for-uae-aviation-iact-signs-first-aeroval-agreement-with-hayways/",
-        "source": "Gulf Business",
-        "domain": "gulfbusiness.com",
-        "date": "2026-12-28",
-        "description": "The agreement marks a major milestone for IACT’s AeroVal programme, bringing its aviation safety evaluation framework into operational implementation",
-        "hoursAgo": 18,
-        "score": 6,
-        "topic": "Global Economic Signals",
-        "origin": "uae-rss"
-      },
-      {
-        "title": "Saudi Arabia opens Hajj 2027 registration, package bookings start December 30",
-        "url": "https://gulfbusiness.com/en/2026/saudi-arabia/saudi-arabia-opens-hajj-2027-registration-package-bookings-start-december-30/",
-        "source": "Gulf Business",
-        "domain": "gulfbusiness.com",
-        "date": "2026-12-28",
-        "description": "Citizens and legal residents can register through Nusuk, with priority given to first-time pilgrims",
-        "hoursAgo": 21,
-        "score": 6,
-        "topic": "Global Economic Signals",
-        "origin": "uae-rss"
       }
     ]
   },
-  "totalCount": 5
+  "totalCount": 6
 }
