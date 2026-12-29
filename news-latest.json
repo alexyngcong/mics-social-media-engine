@@ -1,25 +1,25 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-29T12:00:39.832Z",
+  "generatedAt": "2026-12-29T19:51:44.311Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 0,
+    "gdelt": 10,
     "googleNews": 150,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 15
   },
   "diagnostic": {
-    "totalFetched": 175,
-    "afterDedup": 163,
-    "big4Rejected": 4,
-    "englishOnly": 159,
-    "withinRecency": 49,
-    "scored": 49,
-    "passed": 6
+    "totalFetched": 185,
+    "afterDedup": 172,
+    "big4Rejected": 3,
+    "englishOnly": 169,
+    "withinRecency": 62,
+    "scored": 62,
+    "passed": 4
   },
   "rooms": {
     "growth": [],
@@ -31,21 +31,9 @@
         "domain": "gulfbusiness.com",
         "date": "2026-12-29",
         "description": "UAE economy to grow 9.4% in 2027, Central Bank forecasts  Gulf Business",
-        "hoursAgo": 6,
+        "hoursAgo": 14,
         "score": 6,
         "topic": "Banking & Rates",
-        "origin": "google-news"
-      },
-      {
-        "title": "UAE economic growth forecast to jump from 1.3% to 9.4% in 2027 - Gulf News",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRDV3TFNlMkJIOC1ZYTZQRVNhS3FDbDdOLUM1bHUzY01EaEMxMUlKcko0ZTNoMmExUHg2VGdjX1F0d0RUcVIzS19LM1o4Y2JaUjB1QzdFTmF1M01Tc1p6TzJaUHFRNzAzVjlsZXNzdEh1MUh1RDc4WHpWN2FEV3BGMVJrZlRvdXVYaHI4M2NrcnRPMnZHcHM4dGZCd9IBqwFBVV95cUxQQ1c2aU1yUnhQbnlReUNTV1Q3b0pRa3J6SHdWa3NsRVpDVzM4ZDl2cVBJS25kYmpqNFZCclVsdzQ0YXlRWW9pTDV0LUJjZ0Ryc0NJLUZrUVVQaWlxOEtRUHJ2THZTQ09GVmhuejVLLVBQejkwSm1BM0tpZ0luZ3Vndk1Ha2Jib0NKQ3BHUGtvOGVnZkdOblBnUTAzeHhUQ1FIUUhZa3NNMGQ0WDQ?oc=5",
-        "source": "Gulf News",
-        "domain": "gulfnews.com",
-        "date": "2026-12-28",
-        "description": "UAE economic growth forecast to jump from 1.3% to 9.4% in 2027  Gulf News",
-        "hoursAgo": 20,
-        "score": 6,
-        "topic": "Market Trends",
         "origin": "google-news"
       }
     ],
@@ -57,7 +45,7 @@
         "domain": "gulfbusiness.com",
         "date": "2026-12-29",
         "description": "Saudi Arabia is tightening visa compliance with hefty penalties for overstayers while introducing more flexible tourist visa rules. Meanwhile, Saudi passport holders can now travel to Serbia without an entry visa",
-        "hoursAgo": 3,
+        "hoursAgo": 11,
         "score": 6,
         "topic": "Tax & Regulatory",
         "origin": "uae-rss"
@@ -65,42 +53,30 @@
     ],
     "world": [
       {
+        "title": "UAE's Economy to Surge 9.4% in 2027 as Oil Output Jumps - Crude Oil Prices Today | OilPrice.com",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTHYxQUx3dkw5VWlFRWc3bkxCc2w2M3dVU25VVFEtb3R2LUZQT3Z5SWE4VlVGcXEyU3dCVGRoNU9zM21rVEJ2ZXFNUE9Rd3lpTDV4R1Y2Y203T0V2MnNzOE44NlZUTUxDdGVPYWNHUllLVUdiZmE4R3JVdXI1cjNNSEt5cVBXUzQ5TDlDMzl4S2stcmZLZ3ZBRnhVbnFKM1JETGU0SFhDZVRrTkky0gGyAUFVX3lxTE1Eamhyd2ZtT2p4YWlOdnVfX0lqdktiN2ljYWJYNzM4dHp0YzVaX3REVmotSTdrRFByLTM2S01NZDExWjNWR3l5M25ocjRBRTdNZGRkeGZCT3JxempQZENfN1lGRkhFcERkS3h2Y3JTQlhzSjFHeFRHNUdIY203TGRDbWhzcFR0WlFQeXk1ZlRSRFFNVUoxMWJaSFZKam1pc1RiNlVsMXNzMXk0UmtGV0xfTFE?oc=5",
+        "source": "Crude Oil Prices Today | OilPrice.com",
+        "domain": "oilprice.com",
+        "date": "2026-12-29",
+        "description": "UAE's Economy to Surge 9.4% in 2027 as Oil Output Jumps  Crude Oil Prices Today | OilPrice.com",
+        "hoursAgo": 4,
+        "score": 6,
+        "topic": "Oil & Energy Markets",
+        "origin": "google-news"
+      },
+      {
         "title": "Dubai’s RTA unveils UAE-first corporate hub as AI technology promises 50% faster vehicle inspections - Gulf Business",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaWNkREQ2NUUwdjloUlRwV1l5ZERWSG03VGhLbnFYSTVDd1ZSSk43dEphOGU3YTQzMTZhVG9fVGVTcng5ak1tMWFkRlU0bmtZSFRUQmYwa1NNU2FVZjhtaHNUM0VPbm51TXhCOGs4N0RMcld3bXBlVkRGcmM3Y2xVLThJOWlwZ0pjRHczMDBfdUdwdlAzazFuT2VEejlVMXNVZ2tibkR5aDlDd2hwUS1xVDYxZzZ0cUNLSy14SFdBbV9WajRpcmZNT040dEN1TmN5ZW5ldkZB?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYW91Q2tNUnhBX2NvMHNkWVBCODdaWGpUbVBpMWtqdFNNS2FQaWoxb0M0VkI5OHRTc2h1ckl6LXJrQl9JajFzT1gwNFRNNU1keUh5Z29QZ2FROFc3N1RCUzVLaFRpd2NGc01qTnFBMnRfczJRR3A1SGYyTnFmblUwVV96aDJFaktCNElKUkdwNDZuQ2QtczdUTzMwVXJiOHZSS0xQS2hhRWZXRTFHcnVRc3ItRl9pM21CMktObEtXR3BPaXRYVG5vS0F5MUNUelhzMEpoNG8xRVl5Zw?oc=5",
         "source": "Gulf Business",
         "domain": "gulfbusiness.com",
         "date": "2026-12-27",
         "description": "Dubai’s RTA unveils UAE-first corporate hub as AI technology promises 50% faster vehicle inspections  Gulf Business",
-        "hoursAgo": 41,
-        "score": 6.5,
-        "topic": "AI & Technology",
-        "origin": "google-news"
-      },
-      {
-        "title": "UAE and Neol sign MoU to pilot AI-based talent and labour market analytics platform - Gulf Today",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVDY1V1otQzNmcERHREp1dHRvSHlWSHJkbFhXVFF5N3cxLUVRSjdicnRtakxjTWZ6UzFtTnh3RHRobHhBcE1GSWtVSlVISUJCMk13VktxUUF4OGluSmFSRDR3NGl5RXA1V0NiUlR4bGFYQ3ktcEhva2NBTExUa3ZkcFI0dTZUMzBzdlBFYXZId3I2LUt2dTlEV3dTU0VEVFpselpBZG1aNjl3MkZCbTVIc0ZlTzJUTnVOOW1NU1diUjlpUQ?oc=5",
-        "source": "Gulf Today",
-        "domain": "gulftoday.ae",
-        "date": "2026-12-28",
-        "description": "UAE and Neol sign MoU to pilot AI-based talent and labour market analytics platform  Gulf Today",
-        "hoursAgo": 18,
+        "hoursAgo": 52,
         "score": 6,
         "topic": "AI & Technology",
-        "origin": "google-news"
-      },
-      {
-        "title": "NRIs: Own property in Dubai? India’s December 31 tax deadline nears - Gulf News",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUWdERDdlX3RHRnJSV29BS3drX0ZkaWFlLWkyTko0SWhjalVBRzljcWZadUFHOERtTTdNZFVuajVQZzdxM3pmQXhtdnlWS3cyZzM2TjhGMERSWGxqY3lnVTJ6SFVpeWVEOEdZTV9sTjR5emM1ck5fRDhILUdNd1R1OV8wanlvUEQ5dGw5MUhRM1UycWFMMFJNXzQ3SVRmdWRFODZlbUdUcUwtR0ZmX0VGc2t3Wm03QdIByAFBVV95cUxPcXpqeHlkOGJkU0o4YjIyZFhQRkkzanpsODNfVW5BWXpRSmI5aHdWZTFQSmo4dXJ0YWtPVF9oSFB3ajBNMExocl92X2NmODhfOUNIREh1bjRkVDA4UVJaY1praWhKTEVQWVA0M25pLTFoT0NrTnVEalgyTUhNYzlEZEZZOVhHeU5nQVFEQUpSZS1meHIxYzFJTHVfUmU2V0V5N01SbzVSRVRUU0VpZGZ4RTNkdVFNWnN3QnprSmxpY1o5aW1MZDFqbQ?oc=5",
-        "source": "Gulf News",
-        "domain": "gulfnews.com",
-        "date": "2026-12-27",
-        "description": "NRIs: Own property in Dubai? India’s December 31 tax deadline nears  Gulf News",
-        "hoursAgo": 59,
-        "score": 6,
-        "topic": "Global Economic Signals",
         "origin": "google-news"
       }
     ]
   },
-  "totalCount": 6
+  "totalCount": 4
 }
