@@ -1,24 +1,24 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-28T18:33:17.170Z",
+  "generatedAt": "2026-12-29T02:46:37.867Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
     "gdelt": 0,
-    "googleNews": 90,
+    "googleNews": 150,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 15
   },
   "diagnostic": {
-    "totalFetched": 115,
-    "afterDedup": 105,
-    "big4Rejected": 4,
-    "englishOnly": 101,
-    "withinRecency": 36,
-    "scored": 36,
+    "totalFetched": 175,
+    "afterDedup": 162,
+    "big4Rejected": 3,
+    "englishOnly": 159,
+    "withinRecency": 43,
+    "scored": 43,
     "passed": 5
   },
   "rooms": {
@@ -31,7 +31,7 @@
         "domain": "gulfnews.com",
         "date": "2026-12-28",
         "description": "UAE economic growth forecast to jump from 1.3% to 9.4% in 2027  Gulf News",
-        "hoursAgo": 2,
+        "hoursAgo": 10,
         "score": 6,
         "topic": "Market Trends",
         "origin": "google-news"
@@ -46,21 +46,21 @@
         "domain": "gulfbusiness.com",
         "date": "2026-12-27",
         "description": "Dubai’s RTA unveils UAE-first corporate hub as AI technology promises 50% faster vehicle inspections  Gulf Business",
-        "hoursAgo": 23,
-        "score": 7,
+        "hoursAgo": 31,
+        "score": 6.5,
         "topic": "AI & Technology",
         "origin": "google-news"
       },
       {
-        "title": "UAE and Neol sign MoU to pilot AI-based talent and labour market analytics platform - Gulf Today",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVDY1V1otQzNmcERHREp1dHRvSHlWSHJkbFhXVFF5N3cxLUVRSjdicnRtakxjTWZ6UzFtTnh3RHRobHhBcE1GSWtVSlVISUJCMk13VktxUUF4OGluSmFSRDR3NGl5RXA1V0NiUlR4bGFYQ3ktcEhva2NBTExUa3ZkcFI0dTZUMzBzdlBFYXZId3I2LUt2dTlEV3dTU0VEVFpselpBZG1aNjl3MkZCbTVIc0ZlTzJUTnVOOW1NU1diUjlpUQ?oc=5",
-        "source": "Gulf Today",
-        "domain": "gulftoday.ae",
-        "date": "2026-12-28",
-        "description": "UAE and Neol sign MoU to pilot AI-based talent and labour market analytics platform  Gulf Today",
-        "hoursAgo": 1,
+        "title": "NRIs: Own property in Dubai? India’s December 31 tax deadline nears - Gulf News",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUWdERDdlX3RHRnJSV29BS3drX0ZkaWFlLWkyTko0SWhjalVBRzljcWZadUFHOERtTTdNZFVuajVQZzdxM3pmQXhtdnlWS3cyZzM2TjhGMERSWGxqY3lnVTJ6SFVpeWVEOEdZTV9sTjR5emM1ck5fRDhILUdNd1R1OV8wanlvUEQ5dGw5MUhRM1UycWFMMFJNXzQ3SVRmdWRFODZlbUdUcUwtR0ZmX0VGc2t3Wm03QdIByAFBVV95cUxPcXpqeHlkOGJkU0o4YjIyZFhQRkkzanpsODNfVW5BWXpRSmI5aHdWZTFQSmo4dXJ0YWtPVF9oSFB3ajBNMExocl92X2NmODhfOUNIREh1bjRkVDA4UVJaY1praWhKTEVQWVA0M25pLTFoT0NrTnVEalgyTUhNYzlEZEZZOVhHeU5nQVFEQUpSZS1meHIxYzFJTHVfUmU2V0V5N01SbzVSRVRUU0VpZGZ4RTNkdVFNWnN3QnprSmxpY1o5aW1MZDFqbQ?oc=5",
+        "source": "Gulf News",
+        "domain": "gulfnews.com",
+        "date": "2026-12-27",
+        "description": "NRIs: Own property in Dubai? India’s December 31 tax deadline nears  Gulf News",
+        "hoursAgo": 50,
         "score": 6,
-        "topic": "AI & Technology",
+        "topic": "Global Economic Signals",
         "origin": "google-news"
       },
       {
@@ -70,7 +70,7 @@
         "domain": "gulfbusiness.com",
         "date": "2026-12-28",
         "description": "The agreement marks a major milestone for IACT’s AeroVal programme, bringing its aviation safety evaluation framework into operational implementation",
-        "hoursAgo": 10,
+        "hoursAgo": 18,
         "score": 6,
         "topic": "Global Economic Signals",
         "origin": "uae-rss"
@@ -82,7 +82,7 @@
         "domain": "gulfbusiness.com",
         "date": "2026-12-28",
         "description": "Citizens and legal residents can register through Nusuk, with priority given to first-time pilgrims",
-        "hoursAgo": 13,
+        "hoursAgo": 21,
         "score": 6,
         "topic": "Global Economic Signals",
         "origin": "uae-rss"
