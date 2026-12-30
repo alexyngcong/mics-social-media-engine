@@ -1,24 +1,24 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-29T19:51:44.311Z",
+  "generatedAt": "2026-12-30T01:11:55.691Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 10,
+    "gdelt": 11,
     "googleNews": 150,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 15
   },
   "diagnostic": {
-    "totalFetched": 185,
+    "totalFetched": 186,
     "afterDedup": 172,
     "big4Rejected": 3,
     "englishOnly": 169,
-    "withinRecency": 62,
-    "scored": 62,
+    "withinRecency": 64,
+    "scored": 64,
     "passed": 4
   },
   "rooms": {
@@ -31,7 +31,7 @@
         "domain": "gulfbusiness.com",
         "date": "2026-12-29",
         "description": "UAE economy to grow 9.4% in 2027, Central Bank forecasts  Gulf Business",
-        "hoursAgo": 14,
+        "hoursAgo": 19,
         "score": 6,
         "topic": "Banking & Rates",
         "origin": "google-news"
@@ -45,7 +45,7 @@
         "domain": "gulfbusiness.com",
         "date": "2026-12-29",
         "description": "Saudi Arabia is tightening visa compliance with hefty penalties for overstayers while introducing more flexible tourist visa rules. Meanwhile, Saudi passport holders can now travel to Serbia without an entry visa",
-        "hoursAgo": 11,
+        "hoursAgo": 17,
         "score": 6,
         "topic": "Tax & Regulatory",
         "origin": "uae-rss"
@@ -59,7 +59,7 @@
         "domain": "oilprice.com",
         "date": "2026-12-29",
         "description": "UAE's Economy to Surge 9.4% in 2027 as Oil Output Jumps  Crude Oil Prices Today | OilPrice.com",
-        "hoursAgo": 4,
+        "hoursAgo": 10,
         "score": 6,
         "topic": "Oil & Energy Markets",
         "origin": "google-news"
@@ -71,7 +71,7 @@
         "domain": "gulfbusiness.com",
         "date": "2026-12-27",
         "description": "Dubai’s RTA unveils UAE-first corporate hub as AI technology promises 50% faster vehicle inspections  Gulf Business",
-        "hoursAgo": 52,
+        "hoursAgo": 57,
         "score": 6,
         "topic": "AI & Technology",
         "origin": "google-news"
