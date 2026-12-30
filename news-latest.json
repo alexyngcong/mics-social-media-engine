@@ -1,56 +1,30 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-30T01:11:55.691Z",
+  "generatedAt": "2026-12-30T11:33:47.026Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 11,
+    "gdelt": 0,
     "googleNews": 150,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 15
   },
   "diagnostic": {
-    "totalFetched": 186,
-    "afterDedup": 172,
-    "big4Rejected": 3,
-    "englishOnly": 169,
-    "withinRecency": 64,
-    "scored": 64,
-    "passed": 4
+    "totalFetched": 175,
+    "afterDedup": 160,
+    "big4Rejected": 2,
+    "englishOnly": 158,
+    "withinRecency": 55,
+    "scored": 55,
+    "passed": 2
   },
   "rooms": {
     "growth": [],
-    "capital": [
-      {
-        "title": "UAE economy to grow 9.4% in 2027, Central Bank forecasts - Gulf Business",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQR3hDUVJJMFhkUmdjTk9VLTBhamdyNzgyZFJlckRYVkxmNk5zRV9NbENFeUlZYmtKRFpVellLMmFVODVxYXlWMWlua2VBeUpzR3BFRVAyNUg5U2YycWh3b2o2S3pSeEhTSDlYa1g5TnZFSDVBY1RSVVcxNnl6eHJwcXh1bk11NXZEMmVBaFZGR0dfcDlpZktyTm9mNnM?oc=5",
-        "source": "Gulf Business",
-        "domain": "gulfbusiness.com",
-        "date": "2026-12-29",
-        "description": "UAE economy to grow 9.4% in 2027, Central Bank forecasts  Gulf Business",
-        "hoursAgo": 19,
-        "score": 6,
-        "topic": "Banking & Rates",
-        "origin": "google-news"
-      }
-    ],
-    "risk": [
-      {
-        "title": "Saudi Arabia issues visa overstay warning: SAR50,000 fine, six months in jail and deportation",
-        "url": "https://gulfbusiness.com/en/2026/saudi-arabia/saudi-arabia-issues-visa-overstay-warning-sar50000-fine-six-months-in-jail-and-deportation/",
-        "source": "Gulf Business",
-        "domain": "gulfbusiness.com",
-        "date": "2026-12-29",
-        "description": "Saudi Arabia is tightening visa compliance with hefty penalties for overstayers while introducing more flexible tourist visa rules. Meanwhile, Saudi passport holders can now travel to Serbia without an entry visa",
-        "hoursAgo": 17,
-        "score": 6,
-        "topic": "Tax & Regulatory",
-        "origin": "uae-rss"
-      }
-    ],
+    "capital": [],
+    "risk": [],
     "world": [
       {
         "title": "UAE's Economy to Surge 9.4% in 2027 as Oil Output Jumps - Crude Oil Prices Today | OilPrice.com",
@@ -59,7 +33,7 @@
         "domain": "oilprice.com",
         "date": "2026-12-29",
         "description": "UAE's Economy to Surge 9.4% in 2027 as Oil Output Jumps  Crude Oil Prices Today | OilPrice.com",
-        "hoursAgo": 10,
+        "hoursAgo": 20,
         "score": 6,
         "topic": "Oil & Energy Markets",
         "origin": "google-news"
@@ -71,12 +45,12 @@
         "domain": "gulfbusiness.com",
         "date": "2026-12-27",
         "description": "Dubai’s RTA unveils UAE-first corporate hub as AI technology promises 50% faster vehicle inspections  Gulf Business",
-        "hoursAgo": 57,
+        "hoursAgo": 67,
         "score": 6,
         "topic": "AI & Technology",
         "origin": "google-news"
       }
     ]
   },
-  "totalCount": 4
+  "totalCount": 2
 }
