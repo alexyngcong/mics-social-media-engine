@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-30T11:33:47.026Z",
+  "generatedAt": "2026-12-30T23:45:55.304Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
@@ -14,43 +14,31 @@
   },
   "diagnostic": {
     "totalFetched": 175,
-    "afterDedup": 160,
+    "afterDedup": 164,
     "big4Rejected": 2,
-    "englishOnly": 158,
-    "withinRecency": 55,
-    "scored": 55,
-    "passed": 2
+    "englishOnly": 162,
+    "withinRecency": 61,
+    "scored": 61,
+    "passed": 1
   },
   "rooms": {
-    "growth": [],
-    "capital": [],
-    "risk": [],
-    "world": [
+    "growth": [
       {
-        "title": "UAE's Economy to Surge 9.4% in 2027 as Oil Output Jumps - Crude Oil Prices Today | OilPrice.com",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTHYxQUx3dkw5VWlFRWc3bkxCc2w2M3dVU25VVFEtb3R2LUZQT3Z5SWE4VlVGcXEyU3dCVGRoNU9zM21rVEJ2ZXFNUE9Rd3lpTDV4R1Y2Y203T0V2MnNzOE44NlZUTUxDdGVPYWNHUllLVUdiZmE4R3JVdXI1cjNNSEt5cVBXUzQ5TDlDMzl4S2stcmZLZ3ZBRnhVbnFKM1JETGU0SFhDZVRrTkky0gGyAUFVX3lxTE1Eamhyd2ZtT2p4YWlOdnVfX0lqdktiN2ljYWJYNzM4dHp0YzVaX3REVmotSTdrRFByLTM2S01NZDExWjNWR3l5M25ocjRBRTdNZGRkeGZCT3JxempQZENfN1lGRkhFcERkS3h2Y3JTQlhzSjFHeFRHNUdIY203TGRDbWhzcFR0WlFQeXk1ZlRSRFFNVUoxMWJaSFZKam1pc1RiNlVsMXNzMXk0UmtGV0xfTFE?oc=5",
-        "source": "Crude Oil Prices Today | OilPrice.com",
-        "domain": "oilprice.com",
-        "date": "2026-12-29",
-        "description": "UAE's Economy to Surge 9.4% in 2027 as Oil Output Jumps  Crude Oil Prices Today | OilPrice.com",
-        "hoursAgo": 20,
+        "title": "Dubai's GDP grows 2.8% in 2026 Q3 to hit Dh251 billion - Khaleej Times",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjg2eW13SGtmNTBrcF9LZlUyRDF2TGpOUzl6aHpyNkZUa3Qzdmg4dnVoM0JBUFhRR0x4Z1h0N1NRZmUzT2Fjck14R2h4dW8yNldudHpTTGxZcTdLcEVQTW1uaFE4ei14aExuUXJqMWYyNUR5SWNVYXc5ZnRLOXloUVF5Z2lRd25fRk1PV3BreVJFQ3PSAZsBQVVfeXFMUENwZE1SbmxYa3U1OGJTSUpWR1NLbnM2TGEzeVUwbGxLX2ctYUFOQUJQV01TbGxrX3NXeFhmckV0VU1CZ05Bamt4bkx0dFBvSTlZamRYQndXNU95LUNTZWtOS0N3eHNpR2xrMUNTblRvNEYzdHFia3daZEZiMEFEM2hYcXM2RjFpbjBQWlhOWUlTM0Ywa2ZQZnVtRHM?oc=5",
+        "source": "Khaleej Times",
+        "domain": "khaleejtimes.com",
+        "date": "2026-12-30",
+        "description": "Dubai's GDP grows 2.8% in 2026 Q3 to hit Dh251 billion  Khaleej Times",
+        "hoursAgo": 9,
         "score": 6,
-        "topic": "Oil & Energy Markets",
-        "origin": "google-news"
-      },
-      {
-        "title": "Dubai’s RTA unveils UAE-first corporate hub as AI technology promises 50% faster vehicle inspections - Gulf Business",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYW91Q2tNUnhBX2NvMHNkWVBCODdaWGpUbVBpMWtqdFNNS2FQaWoxb0M0VkI5OHRTc2h1ckl6LXJrQl9JajFzT1gwNFRNNU1keUh5Z29QZ2FROFc3N1RCUzVLaFRpd2NGc01qTnFBMnRfczJRR3A1SGYyTnFmblUwVV96aDJFaktCNElKUkdwNDZuQ2QtczdUTzMwVXJiOHZSS0xQS2hhRWZXRTFHcnVRc3ItRl9pM21CMktObEtXR3BPaXRYVG5vS0F5MUNUelhzMEpoNG8xRVl5Zw?oc=5",
-        "source": "Gulf Business",
-        "domain": "gulfbusiness.com",
-        "date": "2026-12-27",
-        "description": "Dubai’s RTA unveils UAE-first corporate hub as AI technology promises 50% faster vehicle inspections  Gulf Business",
-        "hoursAgo": 67,
-        "score": 6,
-        "topic": "AI & Technology",
+        "topic": "UAE/GCC Economy",
         "origin": "google-news"
       }
-    ]
+    ],
+    "capital": [],
+    "risk": [],
+    "world": []
   },
-  "totalCount": 2
+  "totalCount": 1
 }
