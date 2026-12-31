@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T00:54:30.438Z",
+  "generatedAt": "2026-12-31T19:31:46.778Z",
   "weekOf": "31 Dec 2026",
   "totalCount": 10,
   "posts": [
     {
       "n": 1,
-      "slug": "dubai-s-gdp-grows-2-8-in-2026-q3-to-hit-",
+      "slug": "dubai-international-forecasts-more-than-",
       "slot": {
         "day": "Sun",
         "time": "18:00 GST"
@@ -16,19 +16,19 @@
       "typeLabel": "WEEK AHEAD",
       "typeIcon": "🔒",
       "typeAccent": "#A8926A",
-      "room": "growth",
-      "roomColor": "#4ADE80",
-      "roomLabel": "GROWTH SIGNALS",
-      "theme": "growth_expansion",
-      "tier": "WEEK AHEAD GROWTH",
-      "title": "Dubai's GDP grows 2.8% in 2026 Q3 to hit Dh251 billion - Khaleej Times",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVjg2eW13SGtmNTBrcF9LZlUyRDF2TGpOUzl6aHpyNkZUa3Qzdmg4dnVoM0JBUFhRR0x4Z1h0N1NRZmUzT2Fjck14R2h4dW8yNldudHpTTGxZcTdLcEVQTW1uaFE4ei14aExuUXJqMWYyNUR5SWNVYXc5ZnRLOXloUVF5Z2lRd25fRk1PV3BreVJFQ3PSAZsBQVVfeXFMUENwZE1SbmxYa3U1OGJTSUpWR1NLbnM2TGEzeVUwbGxLX2ctYUFOQUJQV01TbGxrX3NXeFhmckV0VU1CZ05Bamt4bkx0dFBvSTlZamRYQndXNU95LUNTZWtOS0N3eHNpR2xrMUNTblRvNEYzdHFia3daZEZiMEFEM2hYcXM2RjFpbjBQWlhOWUlTM0Ywa2ZQZnVtRHM?oc=5",
-      "filenameBase": "post-1-dubai-s-gdp-grows-2-8-in-2026-q3-to-hit-",
+      "room": "capital",
+      "roomColor": "#F0C050",
+      "roomLabel": "CAPITAL · CASH",
+      "theme": "treasury_capital",
+      "tier": "WEEK AHEAD CAPITAL",
+      "title": "Dubai International forecasts more than 7.2 million passengers in January 2027",
+      "sourceUrl": "https://gulfbusiness.com/en/2026/transport/dubai-international-forecasts-more-than-7-2-million-passengers-in-january-2027/",
+      "filenameBase": "post-1-dubai-international-forecasts-more-than-",
       "photoUrl": "/mics-social-media-engine/photos/growth/01_dubai_skyline_night.jpg",
-      "stat": "2.8%",
-      "headlineLine1": "Dubai's GDP grows 2.8% in 2026 Q3 to hit Dh251 billion",
-      "headlineLine2": "",
-      "hoursAgo": 10
+      "stat": "",
+      "headlineLine1": "Dubai International forecasts more t…",
+      "headlineLine2": "7.2 million passengers in January 2027",
+      "hoursAgo": 12
     },
     {
       "n": 2,
