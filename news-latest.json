@@ -1,25 +1,25 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-31T00:54:13.387Z",
+  "generatedAt": "2026-12-31T11:56:49.067Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 100,
+    "gdelt": 0,
     "googleNews": 150,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 15
   },
   "diagnostic": {
-    "totalFetched": 275,
-    "afterDedup": 212,
-    "big4Rejected": 1,
-    "englishOnly": 193,
-    "withinRecency": 89,
-    "scored": 89,
-    "passed": 1
+    "totalFetched": 175,
+    "afterDedup": 162,
+    "big4Rejected": 2,
+    "englishOnly": 160,
+    "withinRecency": 57,
+    "scored": 57,
+    "passed": 2
   },
   "rooms": {
     "growth": [
@@ -30,15 +30,28 @@
         "domain": "khaleejtimes.com",
         "date": "2026-12-30",
         "description": "Dubai's GDP grows 2.8% in 2026 Q3 to hit Dh251 billion  Khaleej Times",
-        "hoursAgo": 10,
+        "hoursAgo": 21,
         "score": 6,
         "topic": "UAE/GCC Economy",
         "origin": "google-news"
       }
     ],
-    "capital": [],
+    "capital": [
+      {
+        "title": "Dubai International forecasts more than 7.2 million passengers in January 2027",
+        "url": "https://gulfbusiness.com/en/2026/transport/dubai-international-forecasts-more-than-7-2-million-passengers-in-january-2027/",
+        "source": "Gulf Business",
+        "domain": "gulfbusiness.com",
+        "date": "2026-12-31",
+        "description": "Traffic is expected to peak at about 265,000 passengers on January 3, with more than 3 million forecast during the first 12 days of 2027",
+        "hoursAgo": 5,
+        "score": 6,
+        "topic": "Market Trends",
+        "origin": "uae-rss"
+      }
+    ],
     "risk": [],
     "world": []
   },
-  "totalCount": 1
+  "totalCount": 2
 }
