@@ -1,24 +1,24 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-30T23:45:55.304Z",
+  "generatedAt": "2026-12-31T00:54:13.387Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 0,
+    "gdelt": 100,
     "googleNews": 150,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 15
   },
   "diagnostic": {
-    "totalFetched": 175,
-    "afterDedup": 164,
-    "big4Rejected": 2,
-    "englishOnly": 162,
-    "withinRecency": 61,
-    "scored": 61,
+    "totalFetched": 275,
+    "afterDedup": 212,
+    "big4Rejected": 1,
+    "englishOnly": 193,
+    "withinRecency": 89,
+    "scored": 89,
     "passed": 1
   },
   "rooms": {
@@ -30,7 +30,7 @@
         "domain": "khaleejtimes.com",
         "date": "2026-12-30",
         "description": "Dubai's GDP grows 2.8% in 2026 Q3 to hit Dh251 billion  Khaleej Times",
-        "hoursAgo": 9,
+        "hoursAgo": 10,
         "score": 6,
         "topic": "UAE/GCC Economy",
         "origin": "google-news"
