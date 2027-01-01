@@ -1,24 +1,24 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2026-12-31T19:31:33.755Z",
+  "generatedAt": "2027-01-01T01:12:23.866Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 0,
-    "googleNews": 0,
+    "gdelt": 23,
+    "googleNews": 70,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 15
   },
   "diagnostic": {
-    "totalFetched": 25,
-    "afterDedup": 22,
+    "totalFetched": 118,
+    "afterDedup": 105,
     "big4Rejected": 0,
-    "englishOnly": 22,
-    "withinRecency": 22,
-    "scored": 22,
+    "englishOnly": 104,
+    "withinRecency": 48,
+    "scored": 48,
     "passed": 1
   },
   "rooms": {
@@ -31,7 +31,7 @@
         "domain": "gulfbusiness.com",
         "date": "2026-12-31",
         "description": "Traffic is expected to peak at about 265,000 passengers on January 3, with more than 3 million forecast during the first 12 days of 2027",
-        "hoursAgo": 12,
+        "hoursAgo": 18,
         "score": 6,
         "topic": "Market Trends",
         "origin": "uae-rss"
