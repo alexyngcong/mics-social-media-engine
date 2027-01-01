@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T01:12:38.384Z",
+  "generatedAt": "2027-01-01T12:11:08.099Z",
   "weekOf": "1 Jan 2027",
   "totalCount": 10,
   "posts": [
     {
       "n": 1,
-      "slug": "dubai-international-forecasts-more-than-",
+      "slug": "awaiting-world-signal",
       "slot": {
         "day": "Sun",
         "time": "18:00 GST"
@@ -16,19 +16,19 @@
       "typeLabel": "WEEK AHEAD",
       "typeIcon": "🔒",
       "typeAccent": "#A8926A",
-      "room": "capital",
-      "roomColor": "#F0C050",
-      "roomLabel": "CAPITAL · CASH",
-      "theme": "treasury_capital",
-      "tier": "WEEK AHEAD CAPITAL",
-      "title": "Dubai International forecasts more than 7.2 million passengers in January 2027",
-      "sourceUrl": "https://gulfbusiness.com/en/2026/transport/dubai-international-forecasts-more-than-7-2-million-passengers-in-january-2027/",
-      "filenameBase": "post-1-dubai-international-forecasts-more-than-",
-      "photoUrl": "/mics-social-media-engine/photos/growth/01_dubai_skyline_night.jpg",
+      "room": "world",
+      "roomColor": "#5B8DEE",
+      "roomLabel": "WORLD PULSE",
+      "theme": "geopolitics",
+      "tier": "WEEK AHEAD MACRO",
+      "title": "Awaiting World signal",
+      "sourceUrl": "",
+      "filenameBase": "post-1-awaiting-world-signal",
+      "photoUrl": "/mics-social-media-engine/photos/world/05_world_globe.jpg",
       "stat": "",
-      "headlineLine1": "Dubai International forecasts more t…",
-      "headlineLine2": "7.2 million passengers in January 2027",
-      "hoursAgo": 18
+      "headlineLine1": "Awaiting World signal",
+      "headlineLine2": "",
+      "hoursAgo": null
     },
     {
       "n": 2,
