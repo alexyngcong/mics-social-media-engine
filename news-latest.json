@@ -1,31 +1,44 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2027-01-01T12:10:56.810Z",
+  "generatedAt": "2027-01-01T21:58:23.808Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 0,
+    "gdelt": 100,
     "googleNews": 150,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 15
   },
   "diagnostic": {
-    "totalFetched": 175,
-    "afterDedup": 164,
-    "big4Rejected": 1,
-    "englishOnly": 163,
-    "withinRecency": 56,
-    "scored": 56,
-    "passed": 0
+    "totalFetched": 275,
+    "afterDedup": 212,
+    "big4Rejected": 2,
+    "englishOnly": 191,
+    "withinRecency": 82,
+    "scored": 82,
+    "passed": 1
   },
   "rooms": {
     "growth": [],
     "capital": [],
     "risk": [],
-    "world": []
+    "world": [
+      {
+        "title": "UAE firms face Dh120,000 for every Emirati not hired as 2026 deadline expires - Gulf News",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZXJpb1BMQVdYcFJmMGNGRi1RLTBYVkd3NFJEZ1N0RUt0U2lnWWVtY2lXZUpGX1FNeGhyYnNPbUpFU2NyR00wejZ1Yi12dnBxUHI1NTVoRHdRLUZ4dlhBdlhpdmhRa19sN0dRMHNFMk90WjZqeGpTaERPVHpnVURLVDhOc21IdTNTb3NxeHZkWU5GcXVzeTlwc1dIMjloOFdMd1JTVzRKT0Uta3R0cExBc1pvTVJUdDJEX2tISXhtRGlmZ9IB1AFBVV95cUxOSkFqdzFYYTAwRTJaRXhJbGdNdExfbnpkMWhMTWUtZC1WT3F5b3pQcGJIOFplTTEzZHpWZ1R2c2RYQVpObl95djRiZmJ1bDVPbHBrREpvbHo2U3pYZjhURG9pUjYwRkV5VDlEVVlDaGk1MnRZbnh4NEVYTTBpX1RPSzF2MVJIaWdPRVZSRloyTEQzdjF4WldzMlB2UEtOSXF2YWh5MGc5aWJRc0V1WWdNeTVPMVk3eTMwNk1nSU9lbWFsN19xaWQxTHg0T3htOFNOUjhFdw?oc=5",
+        "source": "Gulf News",
+        "domain": "gulfnews.com",
+        "date": "2027-01-01",
+        "description": "UAE firms face Dh120,000 for every Emirati not hired as 2026 deadline expires  Gulf News",
+        "hoursAgo": 14,
+        "score": 7,
+        "topic": "Global Economic Signals",
+        "origin": "google-news"
+      }
+    ]
   },
-  "totalCount": 0
+  "totalCount": 1
 }
