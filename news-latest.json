@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2027-01-01T21:58:23.808Z",
+  "generatedAt": "2027-01-02T04:52:39.792Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
@@ -16,9 +16,9 @@
     "totalFetched": 275,
     "afterDedup": 212,
     "big4Rejected": 2,
-    "englishOnly": 191,
-    "withinRecency": 82,
-    "scored": 82,
+    "englishOnly": 190,
+    "withinRecency": 80,
+    "scored": 80,
     "passed": 1
   },
   "rooms": {
@@ -33,7 +33,7 @@
         "domain": "gulfnews.com",
         "date": "2027-01-01",
         "description": "UAE firms face Dh120,000 for every Emirati not hired as 2026 deadline expires  Gulf News",
-        "hoursAgo": 14,
+        "hoursAgo": 21,
         "score": 7,
         "topic": "Global Economic Signals",
         "origin": "google-news"
