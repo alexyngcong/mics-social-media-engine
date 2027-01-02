@@ -1,25 +1,25 @@
 {
   "schemaVersion": 3,
   "spec": "AI Business Intelligence Command Center v1.0",
-  "generatedAt": "2027-01-02T15:04:48.901Z",
+  "generatedAt": "2027-01-02T20:31:03.503Z",
   "minScore": 6,
   "maxScore": 14,
   "cutoffHours": 72,
   "sources": {
-    "gdelt": 3,
+    "gdelt": 0,
     "googleNews": 150,
     "reddit": 0,
     "trends": 10,
     "uaeRss": 15
   },
   "diagnostic": {
-    "totalFetched": 178,
-    "afterDedup": 167,
-    "big4Rejected": 1,
+    "totalFetched": 175,
+    "afterDedup": 168,
+    "big4Rejected": 2,
     "englishOnly": 166,
-    "withinRecency": 60,
-    "scored": 60,
-    "passed": 1
+    "withinRecency": 55,
+    "scored": 55,
+    "passed": 2
   },
   "rooms": {
     "growth": [],
@@ -27,18 +27,30 @@
     "risk": [],
     "world": [
       {
+        "title": "UAE ranks third in world with $3.9 trillion in state investor assets, ahead of Japan - Gulf News",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaVRzYkpJVmppY1FxWkZiWV9kRzdJTnNtcEtsTUhmTFBtMVB4TGowUU5iZERTMzB0LUg3RFVMUGhNOHo1UF9aZU9rN2V3N1FpODlVWXp1NlItdUtnd2tOaTR5N1RUdlQxVVh3bjdoZ0ViOFFBVjQxNG44QWZOMTdSZVM1S19OQ2pQQWFoVi1jc1lYd1NORzJNLVhlMG1laFVGZlpablFoT3NTMlRWaDJBc01sZ3FkRkY1Z1HSAcoBQVVfeXFMUDc4Q3FUdklBWUx2VjNQTTRjN0djQ0wyR0NoMGgzd1N5ckZNR281c2xZUGIwZXppemxsZDNPUi12c0NsYnFaQjd2UG9qU1kxQnAzV0hicUYtaUQxZF9VUVVKODY3Y2k2bWFRUVY1S3pLUF9PMTNvSWZpbXliNHhMOW9sbTZiZ1dZaTBYRllJMUpxRlFMMVYxZUFHYV9WelRKb1Q2b3B5c25NUTdsUjdaZTB2NE5nbk4zeVdTMzk2MDc2Wl9mUWRYRUp1QQ?oc=5",
+        "source": "Gulf News",
+        "domain": "gulfnews.com",
+        "date": "2027-01-02",
+        "description": "UAE ranks third in world with $3.9 trillion in state investor assets, ahead of Japan  Gulf News",
+        "hoursAgo": 1,
+        "score": 7,
+        "topic": "Global Economic Signals",
+        "origin": "google-news"
+      },
+      {
         "title": "UAE firms face Dh120,000 for every Emirati not hired as 2026 deadline expires - Gulf News",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZXJpb1BMQVdYcFJmMGNGRi1RLTBYVkd3NFJEZ1N0RUt0U2lnWWVtY2lXZUpGX1FNeGhyYnNPbUpFU2NyR00wejZ1Yi12dnBxUHI1NTVoRHdRLUZ4dlhBdlhpdmhRa19sN0dRMHNFMk90WjZqeGpTaERPVHpnVURLVDhOc21IdTNTb3NxeHZkWU5GcXVzeTlwc1dIMjloOFdMd1JTVzRKT0Uta3R0cExBc1pvTVJUdDJEX2tISXhtRGlmZ9IB1AFBVV95cUxOSkFqdzFYYTAwRTJaRXhJbGdNdExfbnpkMWhMTWUtZC1WT3F5b3pQcGJIOFplTTEzZHpWZ1R2c2RYQVpObl95djRiZmJ1bDVPbHBrREpvbHo2U3pYZjhURG9pUjYwRkV5VDlEVVlDaGk1MnRZbnh4NEVYTTBpX1RPSzF2MVJIaWdPRVZSRloyTEQzdjF4WldzMlB2UEtOSXF2YWh5MGc5aWJRc0V1WWdNeTVPMVk3eTMwNk1nSU9lbWFsN19xaWQxTHg0T3htOFNOUjhFdw?oc=5",
         "source": "Gulf News",
         "domain": "gulfnews.com",
         "date": "2027-01-01",
         "description": "UAE firms face Dh120,000 for every Emirati not hired as 2026 deadline expires  Gulf News",
-        "hoursAgo": 32,
+        "hoursAgo": 37,
         "score": 6.5,
         "topic": "Global Economic Signals",
         "origin": "google-news"
       }
     ]
   },
-  "totalCount": 1
+  "totalCount": 2
 }
